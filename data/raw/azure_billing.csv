@@ -1,0 +1,1501 @@
+Date,ServiceName,ResourceId,ResourceLocation,ConsumedQuantity,CostInBillingCurrency,BillingCurrency
+2026-12-01,Virtual Machines,azure-001,East US,44.69,24.25,USD
+2026-12-01,Virtual Machines,azure-002,Central India,57.04,31.33,USD
+2026-12-01,Virtual Machines,azure-003,West Europe,47.78,173.86,USD
+2026-12-01,Virtual Machines,azure-004,Central India,25.97,38.62,USD
+2026-12-01,Virtual Machines,azure-005,West Europe,13.51,172.49,USD
+2026-12-01,Virtual Machines,azure-006,West Europe,77.71,151.53,USD
+2026-12-01,Virtual Machines,azure-007,West Europe,21.73,28.59,USD
+2026-12-01,Virtual Machines,azure-008,Central India,90.73,119.42,USD
+2026-12-01,Virtual Machines,azure-009,West Europe,48.83,149.93,USD
+2026-12-01,Virtual Machines,azure-010,Central India,72.79,86.88,USD
+2026-12-01,Storage,azure-001,East US,81.06,88.35,USD
+2026-12-01,Storage,azure-002,West Europe,82.42,79.86,USD
+2026-12-01,Storage,azure-003,West Europe,61.85,173.6,USD
+2026-12-01,Storage,azure-004,East US,52.94,87.74,USD
+2026-12-01,Storage,azure-005,Central India,35.49,53.39,USD
+2026-12-01,Storage,azure-006,East US,33.2,168.06,USD
+2026-12-01,Storage,azure-007,West Europe,81.05,12.97,USD
+2026-12-01,Storage,azure-008,Central India,56.78,114.88,USD
+2026-12-01,Storage,azure-009,Central India,71.9,78.76,USD
+2026-12-01,Storage,azure-010,East US,19.59,68.23,USD
+2026-12-01,SQL Database,azure-001,West Europe,32.83,87.84,USD
+2026-12-01,SQL Database,azure-002,East US,60.82,164.19,USD
+2026-12-01,SQL Database,azure-003,West Europe,45.77,120.91,USD
+2026-12-01,SQL Database,azure-004,West Europe,80.54,48.26,USD
+2026-12-01,SQL Database,azure-005,East US,60.32,97.88,USD
+2026-12-01,SQL Database,azure-006,East US,61.99,98.11,USD
+2026-12-01,SQL Database,azure-007,East US,76.22,149.81,USD
+2026-12-01,SQL Database,azure-008,West Europe,20.72,164.19,USD
+2026-12-01,SQL Database,azure-009,West Europe,95.43,52.9,USD
+2026-12-01,SQL Database,azure-010,West Europe,46.05,29.85,USD
+2026-12-01,Functions,azure-001,West Europe,65.26,72.24,USD
+2026-12-01,Functions,azure-002,Central India,24.47,133.85,USD
+2026-12-01,Functions,azure-003,Central India,82.39,183.69,USD
+2026-12-01,Functions,azure-004,East US,93.33,158.54,USD
+2026-12-01,Functions,azure-005,Central India,33.68,89.5,USD
+2026-12-01,Functions,azure-006,West Europe,13.4,78.01,USD
+2026-12-01,Functions,azure-007,East US,65.26,80.41,USD
+2026-12-01,Functions,azure-008,West Europe,96.72,104.74,USD
+2026-12-01,Functions,azure-009,Central India,67.63,22.23,USD
+2026-12-01,Functions,azure-010,Central India,86.55,90.14,USD
+2026-12-01,CDN,azure-001,West Europe,35.74,177.68,USD
+2026-12-01,CDN,azure-002,West Europe,55.95,17.98,USD
+2026-12-01,CDN,azure-003,West Europe,25.25,136.32,USD
+2026-12-01,CDN,azure-004,Central India,68.95,18.42,USD
+2026-12-01,CDN,azure-005,Central India,99.71,185.66,USD
+2026-12-01,CDN,azure-006,East US,70.27,150.78,USD
+2026-12-01,CDN,azure-007,Central India,56.6,84.17,USD
+2026-12-01,CDN,azure-008,Central India,92.73,143.17,USD
+2026-12-01,CDN,azure-009,West Europe,84.68,109.83,USD
+2026-12-01,CDN,azure-010,East US,41.27,174.87,USD
+2026-12-02,Virtual Machines,azure-001,Central India,64.57,157.16,USD
+2026-12-02,Virtual Machines,azure-002,East US,61.74,46.63,USD
+2026-12-02,Virtual Machines,azure-003,East US,55.56,58.48,USD
+2026-12-02,Virtual Machines,azure-004,West Europe,36.48,111.44,USD
+2026-12-02,Virtual Machines,azure-005,West Europe,96.1,180.57,USD
+2026-12-02,Virtual Machines,azure-006,West Europe,32.51,167.95,USD
+2026-12-02,Virtual Machines,azure-007,East US,60.69,90.81,USD
+2026-12-02,Virtual Machines,azure-008,East US,96.51,149.05,USD
+2026-12-02,Virtual Machines,azure-009,East US,90.69,93.68,USD
+2026-12-02,Virtual Machines,azure-010,East US,20.46,165.44,USD
+2026-12-02,Storage,azure-001,West Europe,80.98,24.02,USD
+2026-12-02,Storage,azure-002,West Europe,30.69,51.23,USD
+2026-12-02,Storage,azure-003,East US,56.49,68.2,USD
+2026-12-02,Storage,azure-004,East US,32.34,13.73,USD
+2026-12-02,Storage,azure-005,West Europe,77.39,28.56,USD
+2026-12-02,Storage,azure-006,West Europe,93.83,72.87,USD
+2026-12-02,Storage,azure-007,East US,29.67,96.83,USD
+2026-12-02,Storage,azure-008,Central India,95.24,114.12,USD
+2026-12-02,Storage,azure-009,Central India,54.91,133.59,USD
+2026-12-02,Storage,azure-010,West Europe,31.79,47.54,USD
+2026-12-02,SQL Database,azure-001,Central India,28.25,59.24,USD
+2026-12-02,SQL Database,azure-002,West Europe,42.04,56.45,USD
+2026-12-02,SQL Database,azure-003,Central India,92.82,150.65,USD
+2026-12-02,SQL Database,azure-004,West Europe,54.34,132.29,USD
+2026-12-02,SQL Database,azure-005,West Europe,96.22,13.18,USD
+2026-12-02,SQL Database,azure-006,East US,65.86,162.95,USD
+2026-12-02,SQL Database,azure-007,West Europe,88.19,99.64,USD
+2026-12-02,SQL Database,azure-008,West Europe,35.22,99.36,USD
+2026-12-02,SQL Database,azure-009,West Europe,21.54,51.53,USD
+2026-12-02,SQL Database,azure-010,East US,53.05,105.58,USD
+2026-12-02,Functions,azure-001,West Europe,41.26,108.26,USD
+2026-12-02,Functions,azure-002,Central India,51.15,165.15,USD
+2026-12-02,Functions,azure-003,West Europe,51.41,33.43,USD
+2026-12-02,Functions,azure-004,Central India,70.67,134.68,USD
+2026-12-02,Functions,azure-005,Central India,39.29,79.54,USD
+2026-12-02,Functions,azure-006,East US,26.84,121.07,USD
+2026-12-02,Functions,azure-007,East US,52.42,58.79,USD
+2026-12-02,Functions,azure-008,East US,26.55,121.13,USD
+2026-12-02,Functions,azure-009,East US,73.06,87.46,USD
+2026-12-02,Functions,azure-010,East US,35.17,78.27,USD
+2026-12-02,CDN,azure-001,Central India,98.13,44.02,USD
+2026-12-02,CDN,azure-002,Central India,74.87,134.11,USD
+2026-12-02,CDN,azure-003,West Europe,48.9,155.13,USD
+2026-12-02,CDN,azure-004,Central India,82.0,79.8,USD
+2026-12-02,CDN,azure-005,East US,82.51,143.46,USD
+2026-12-02,CDN,azure-006,East US,22.1,43.44,USD
+2026-12-02,CDN,azure-007,West Europe,56.53,171.0,USD
+2026-12-02,CDN,azure-008,East US,37.0,140.26,USD
+2026-12-02,CDN,azure-009,West Europe,14.29,112.06,USD
+2026-12-02,CDN,azure-010,Central India,15.4,29.62,USD
+2026-12-03,Virtual Machines,azure-001,East US,85.51,156.86,USD
+2026-12-03,Virtual Machines,azure-002,West Europe,40.12,29.14,USD
+2026-12-03,Virtual Machines,azure-003,West Europe,60.17,76.25,USD
+2026-12-03,Virtual Machines,azure-004,East US,11.79,156.18,USD
+2026-12-03,Virtual Machines,azure-005,West Europe,96.68,33.58,USD
+2026-12-03,Virtual Machines,azure-006,West Europe,68.49,47.41,USD
+2026-12-03,Virtual Machines,azure-007,East US,41.96,107.84,USD
+2026-12-03,Virtual Machines,azure-008,East US,79.73,131.83,USD
+2026-12-03,Virtual Machines,azure-009,Central India,44.3,91.55,USD
+2026-12-03,Virtual Machines,azure-010,West Europe,96.09,63.0,USD
+2026-12-03,Storage,azure-001,West Europe,82.69,166.55,USD
+2026-12-03,Storage,azure-002,West Europe,65.11,72.06,USD
+2026-12-03,Storage,azure-003,Central India,17.12,84.05,USD
+2026-12-03,Storage,azure-004,East US,38.52,73.17,USD
+2026-12-03,Storage,azure-005,East US,64.48,63.86,USD
+2026-12-03,Storage,azure-006,East US,80.29,82.39,USD
+2026-12-03,Storage,azure-007,West Europe,62.82,179.1,USD
+2026-12-03,Storage,azure-008,East US,25.06,183.86,USD
+2026-12-03,Storage,azure-009,Central India,75.5,164.05,USD
+2026-12-03,Storage,azure-010,West Europe,73.06,129.84,USD
+2026-12-03,SQL Database,azure-001,Central India,45.73,26.25,USD
+2026-12-03,SQL Database,azure-002,East US,59.36,29.01,USD
+2026-12-03,SQL Database,azure-003,East US,57.16,16.69,USD
+2026-12-03,SQL Database,azure-004,Central India,33.62,189.29,USD
+2026-12-03,SQL Database,azure-005,West Europe,93.84,39.64,USD
+2026-12-03,SQL Database,azure-006,Central India,32.27,81.39,USD
+2026-12-03,SQL Database,azure-007,West Europe,21.38,62.58,USD
+2026-12-03,SQL Database,azure-008,Central India,12.57,105.76,USD
+2026-12-03,SQL Database,azure-009,East US,87.78,130.11,USD
+2026-12-03,SQL Database,azure-010,West Europe,94.14,95.16,USD
+2026-12-03,Functions,azure-001,Central India,97.26,109.64,USD
+2026-12-03,Functions,azure-002,Central India,63.17,136.18,USD
+2026-12-03,Functions,azure-003,West Europe,67.23,93.26,USD
+2026-12-03,Functions,azure-004,West Europe,67.58,112.39,USD
+2026-12-03,Functions,azure-005,East US,53.35,107.01,USD
+2026-12-03,Functions,azure-006,Central India,49.77,52.43,USD
+2026-12-03,Functions,azure-007,East US,24.01,77.11,USD
+2026-12-03,Functions,azure-008,West Europe,83.38,13.88,USD
+2026-12-03,Functions,azure-009,East US,35.81,162.93,USD
+2026-12-03,Functions,azure-010,West Europe,92.99,107.25,USD
+2026-12-03,CDN,azure-001,East US,36.96,180.56,USD
+2026-12-03,CDN,azure-002,East US,63.73,148.32,USD
+2026-12-03,CDN,azure-003,West Europe,43.63,153.82,USD
+2026-12-03,CDN,azure-004,West Europe,49.34,85.29,USD
+2026-12-03,CDN,azure-005,West Europe,76.34,56.48,USD
+2026-12-03,CDN,azure-006,East US,29.85,81.37,USD
+2026-12-03,CDN,azure-007,West Europe,31.56,26.1,USD
+2026-12-03,CDN,azure-008,West Europe,82.68,148.09,USD
+2026-12-03,CDN,azure-009,East US,68.36,133.87,USD
+2026-12-03,CDN,azure-010,East US,47.16,106.69,USD
+2026-12-04,Virtual Machines,azure-001,Central India,22.3,163.92,USD
+2026-12-04,Virtual Machines,azure-002,East US,65.6,31.64,USD
+2026-12-04,Virtual Machines,azure-003,West Europe,54.28,60.44,USD
+2026-12-04,Virtual Machines,azure-004,Central India,14.47,69.07,USD
+2026-12-04,Virtual Machines,azure-005,Central India,97.51,107.22,USD
+2026-12-04,Virtual Machines,azure-006,Central India,74.37,62.22,USD
+2026-12-04,Virtual Machines,azure-007,Central India,18.12,141.43,USD
+2026-12-04,Virtual Machines,azure-008,Central India,40.77,14.62,USD
+2026-12-04,Virtual Machines,azure-009,East US,99.82,67.46,USD
+2026-12-04,Virtual Machines,azure-010,Central India,39.72,94.54,USD
+2026-12-04,Storage,azure-001,Central India,15.04,162.15,USD
+2026-12-04,Storage,azure-002,Central India,58.89,150.07,USD
+2026-12-04,Storage,azure-003,East US,83.55,44.33,USD
+2026-12-04,Storage,azure-004,Central India,97.71,159.43,USD
+2026-12-04,Storage,azure-005,East US,79.41,139.21,USD
+2026-12-04,Storage,azure-006,West Europe,99.51,90.85,USD
+2026-12-04,Storage,azure-007,West Europe,79.39,47.45,USD
+2026-12-04,Storage,azure-008,Central India,52.55,104.76,USD
+2026-12-04,Storage,azure-009,East US,94.26,133.3,USD
+2026-12-04,Storage,azure-010,West Europe,13.8,40.23,USD
+2026-12-04,SQL Database,azure-001,West Europe,20.99,178.86,USD
+2026-12-04,SQL Database,azure-002,East US,27.89,97.66,USD
+2026-12-04,SQL Database,azure-003,West Europe,29.6,169.98,USD
+2026-12-04,SQL Database,azure-004,West Europe,49.07,32.1,USD
+2026-12-04,SQL Database,azure-005,East US,62.62,14.68,USD
+2026-12-04,SQL Database,azure-006,Central India,10.8,82.45,USD
+2026-12-04,SQL Database,azure-007,West Europe,52.77,19.47,USD
+2026-12-04,SQL Database,azure-008,East US,79.37,118.13,USD
+2026-12-04,SQL Database,azure-009,East US,18.23,56.27,USD
+2026-12-04,SQL Database,azure-010,West Europe,15.4,122.12,USD
+2026-12-04,Functions,azure-001,Central India,73.12,75.28,USD
+2026-12-04,Functions,azure-002,Central India,53.91,152.88,USD
+2026-12-04,Functions,azure-003,West Europe,80.97,68.38,USD
+2026-12-04,Functions,azure-004,East US,75.99,146.69,USD
+2026-12-04,Functions,azure-005,East US,42.24,15.8,USD
+2026-12-04,Functions,azure-006,Central India,53.68,35.98,USD
+2026-12-04,Functions,azure-007,East US,58.85,89.88,USD
+2026-12-04,Functions,azure-008,West Europe,26.8,99.24,USD
+2026-12-04,Functions,azure-009,West Europe,52.16,73.88,USD
+2026-12-04,Functions,azure-010,West Europe,92.3,166.44,USD
+2026-12-04,CDN,azure-001,Central India,57.8,110.7,USD
+2026-12-04,CDN,azure-002,East US,58.74,91.99,USD
+2026-12-04,CDN,azure-003,West Europe,55.54,92.83,USD
+2026-12-04,CDN,azure-004,Central India,65.78,142.59,USD
+2026-12-04,CDN,azure-005,West Europe,31.49,76.81,USD
+2026-12-04,CDN,azure-006,West Europe,97.04,140.34,USD
+2026-12-04,CDN,azure-007,Central India,57.17,157.79,USD
+2026-12-04,CDN,azure-008,West Europe,23.87,100.56,USD
+2026-12-04,CDN,azure-009,East US,67.68,62.4,USD
+2026-12-04,CDN,azure-010,West Europe,69.3,31.66,USD
+2026-12-05,Virtual Machines,azure-001,Central India,26.08,19.79,USD
+2026-12-05,Virtual Machines,azure-002,Central India,53.68,17.57,USD
+2026-12-05,Virtual Machines,azure-003,West Europe,67.76,29.58,USD
+2026-12-05,Virtual Machines,azure-004,East US,57.32,81.17,USD
+2026-12-05,Virtual Machines,azure-005,East US,14.42,136.83,USD
+2026-12-05,Virtual Machines,azure-006,West Europe,16.38,51.29,USD
+2026-12-05,Virtual Machines,azure-007,Central India,69.02,177.58,USD
+2026-12-05,Virtual Machines,azure-008,Central India,52.13,177.26,USD
+2026-12-05,Virtual Machines,azure-009,East US,60.22,125.73,USD
+2026-12-05,Virtual Machines,azure-010,East US,83.98,179.01,USD
+2026-12-05,Storage,azure-001,Central India,84.13,153.38,USD
+2026-12-05,Storage,azure-002,Central India,76.09,59.32,USD
+2026-12-05,Storage,azure-003,Central India,95.01,160.53,USD
+2026-12-05,Storage,azure-004,Central India,19.11,182.98,USD
+2026-12-05,Storage,azure-005,East US,27.05,53.12,USD
+2026-12-05,Storage,azure-006,Central India,61.3,105.66,USD
+2026-12-05,Storage,azure-007,West Europe,77.43,180.66,USD
+2026-12-05,Storage,azure-008,Central India,78.97,85.9,USD
+2026-12-05,Storage,azure-009,West Europe,51.28,114.63,USD
+2026-12-05,Storage,azure-010,Central India,25.01,130.41,USD
+2026-12-05,SQL Database,azure-001,East US,55.42,44.11,USD
+2026-12-05,SQL Database,azure-002,West Europe,99.86,129.04,USD
+2026-12-05,SQL Database,azure-003,East US,91.22,90.86,USD
+2026-12-05,SQL Database,azure-004,East US,86.04,109.91,USD
+2026-12-05,SQL Database,azure-005,West Europe,48.75,85.4,USD
+2026-12-05,SQL Database,azure-006,West Europe,31.67,141.2,USD
+2026-12-05,SQL Database,azure-007,East US,78.91,109.12,USD
+2026-12-05,SQL Database,azure-008,East US,42.4,176.85,USD
+2026-12-05,SQL Database,azure-009,East US,10.02,92.53,USD
+2026-12-05,SQL Database,azure-010,East US,63.62,18.17,USD
+2026-12-05,Functions,azure-001,East US,10.59,104.13,USD
+2026-12-05,Functions,azure-002,Central India,87.01,187.22,USD
+2026-12-05,Functions,azure-003,West Europe,84.01,15.86,USD
+2026-12-05,Functions,azure-004,West Europe,60.07,175.6,USD
+2026-12-05,Functions,azure-005,Central India,18.49,176.81,USD
+2026-12-05,Functions,azure-006,Central India,22.46,93.95,USD
+2026-12-05,Functions,azure-007,West Europe,32.49,77.34,USD
+2026-12-05,Functions,azure-008,East US,18.27,57.61,USD
+2026-12-05,Functions,azure-009,Central India,76.08,83.16,USD
+2026-12-05,Functions,azure-010,East US,25.56,140.8,USD
+2026-12-05,CDN,azure-001,West Europe,73.26,158.98,USD
+2026-12-05,CDN,azure-002,Central India,63.57,157.87,USD
+2026-12-05,CDN,azure-003,West Europe,82.75,65.47,USD
+2026-12-05,CDN,azure-004,Central India,92.97,79.92,USD
+2026-12-05,CDN,azure-005,East US,47.49,71.52,USD
+2026-12-05,CDN,azure-006,Central India,77.29,166.47,USD
+2026-12-05,CDN,azure-007,Central India,67.05,163.21,USD
+2026-12-05,CDN,azure-008,Central India,37.43,124.53,USD
+2026-12-05,CDN,azure-009,West Europe,60.84,19.33,USD
+2026-12-05,CDN,azure-010,West Europe,29.87,70.18,USD
+2026-12-06,Virtual Machines,azure-001,West Europe,99.76,20.99,USD
+2026-12-06,Virtual Machines,azure-002,West Europe,61.77,184.85,USD
+2026-12-06,Virtual Machines,azure-003,East US,36.08,28.03,USD
+2026-12-06,Virtual Machines,azure-004,Central India,40.26,82.19,USD
+2026-12-06,Virtual Machines,azure-005,West Europe,14.44,96.7,USD
+2026-12-06,Virtual Machines,azure-006,Central India,45.87,83.06,USD
+2026-12-06,Virtual Machines,azure-007,West Europe,21.73,89.34,USD
+2026-12-06,Virtual Machines,azure-008,West Europe,27.83,36.01,USD
+2026-12-06,Virtual Machines,azure-009,West Europe,27.65,82.37,USD
+2026-12-06,Virtual Machines,azure-010,West Europe,57.18,121.65,USD
+2026-12-06,Storage,azure-001,East US,79.91,55.13,USD
+2026-12-06,Storage,azure-002,West Europe,18.06,69.57,USD
+2026-12-06,Storage,azure-003,East US,42.87,131.57,USD
+2026-12-06,Storage,azure-004,East US,63.45,45.91,USD
+2026-12-06,Storage,azure-005,East US,25.23,16.31,USD
+2026-12-06,Storage,azure-006,East US,66.09,74.25,USD
+2026-12-06,Storage,azure-007,Central India,27.97,90.4,USD
+2026-12-06,Storage,azure-008,West Europe,86.75,78.54,USD
+2026-12-06,Storage,azure-009,Central India,31.87,32.0,USD
+2026-12-06,Storage,azure-010,Central India,88.19,122.54,USD
+2026-12-06,SQL Database,azure-001,Central India,40.89,157.98,USD
+2026-12-06,SQL Database,azure-002,East US,50.51,155.16,USD
+2026-12-06,SQL Database,azure-003,Central India,76.6,16.05,USD
+2026-12-06,SQL Database,azure-004,West Europe,57.09,49.71,USD
+2026-12-06,SQL Database,azure-005,East US,66.07,58.04,USD
+2026-12-06,SQL Database,azure-006,West Europe,72.89,188.63,USD
+2026-12-06,SQL Database,azure-007,West Europe,91.54,15.27,USD
+2026-12-06,SQL Database,azure-008,East US,25.33,105.77,USD
+2026-12-06,SQL Database,azure-009,West Europe,65.62,62.55,USD
+2026-12-06,SQL Database,azure-010,West Europe,95.07,21.45,USD
+2026-12-06,Functions,azure-001,West Europe,34.42,23.85,USD
+2026-12-06,Functions,azure-002,West Europe,42.42,163.67,USD
+2026-12-06,Functions,azure-003,East US,88.07,31.2,USD
+2026-12-06,Functions,azure-004,Central India,98.18,127.6,USD
+2026-12-06,Functions,azure-005,West Europe,18.96,102.52,USD
+2026-12-06,Functions,azure-006,West Europe,57.84,68.15,USD
+2026-12-06,Functions,azure-007,West Europe,97.01,45.18,USD
+2026-12-06,Functions,azure-008,West Europe,11.93,111.8,USD
+2026-12-06,Functions,azure-009,West Europe,37.44,56.04,USD
+2026-12-06,Functions,azure-010,West Europe,24.13,99.21,USD
+2026-12-06,CDN,azure-001,East US,41.98,73.73,USD
+2026-12-06,CDN,azure-002,West Europe,34.83,65.81,USD
+2026-12-06,CDN,azure-003,East US,89.08,23.04,USD
+2026-12-06,CDN,azure-004,Central India,94.97,170.49,USD
+2026-12-06,CDN,azure-005,Central India,23.65,180.94,USD
+2026-12-06,CDN,azure-006,West Europe,22.35,171.7,USD
+2026-12-06,CDN,azure-007,West Europe,96.45,141.92,USD
+2026-12-06,CDN,azure-008,West Europe,71.79,121.02,USD
+2026-12-06,CDN,azure-009,West Europe,23.75,86.29,USD
+2026-12-06,CDN,azure-010,West Europe,39.64,184.76,USD
+2026-12-07,Virtual Machines,azure-001,Central India,68.72,108.52,USD
+2026-12-07,Virtual Machines,azure-002,West Europe,82.01,115.42,USD
+2026-12-07,Virtual Machines,azure-003,East US,71.97,165.54,USD
+2026-12-07,Virtual Machines,azure-004,Central India,48.71,171.96,USD
+2026-12-07,Virtual Machines,azure-005,Central India,69.06,173.8,USD
+2026-12-07,Virtual Machines,azure-006,Central India,38.57,112.54,USD
+2026-12-07,Virtual Machines,azure-007,West Europe,20.65,111.21,USD
+2026-12-07,Virtual Machines,azure-008,Central India,75.44,68.53,USD
+2026-12-07,Virtual Machines,azure-009,East US,96.51,148.25,USD
+2026-12-07,Virtual Machines,azure-010,West Europe,94.04,66.0,USD
+2026-12-07,Storage,azure-001,West Europe,34.64,171.16,USD
+2026-12-07,Storage,azure-002,Central India,21.84,150.68,USD
+2026-12-07,Storage,azure-003,West Europe,65.53,16.66,USD
+2026-12-07,Storage,azure-004,West Europe,30.78,119.8,USD
+2026-12-07,Storage,azure-005,West Europe,12.35,53.33,USD
+2026-12-07,Storage,azure-006,East US,22.07,26.15,USD
+2026-12-07,Storage,azure-007,East US,74.08,162.61,USD
+2026-12-07,Storage,azure-008,East US,54.23,78.56,USD
+2026-12-07,Storage,azure-009,Central India,30.36,36.48,USD
+2026-12-07,Storage,azure-010,Central India,93.29,84.73,USD
+2026-12-07,SQL Database,azure-001,Central India,76.81,181.14,USD
+2026-12-07,SQL Database,azure-002,Central India,15.95,187.91,USD
+2026-12-07,SQL Database,azure-003,East US,88.04,177.02,USD
+2026-12-07,SQL Database,azure-004,East US,88.01,99.21,USD
+2026-12-07,SQL Database,azure-005,East US,46.44,169.99,USD
+2026-12-07,SQL Database,azure-006,West Europe,84.19,19.45,USD
+2026-12-07,SQL Database,azure-007,East US,65.04,140.2,USD
+2026-12-07,SQL Database,azure-008,West Europe,58.25,144.16,USD
+2026-12-07,SQL Database,azure-009,West Europe,80.82,126.17,USD
+2026-12-07,SQL Database,azure-010,East US,51.12,104.68,USD
+2026-12-07,Functions,azure-001,Central India,56.68,168.24,USD
+2026-12-07,Functions,azure-002,West Europe,13.53,82.42,USD
+2026-12-07,Functions,azure-003,West Europe,96.63,80.96,USD
+2026-12-07,Functions,azure-004,East US,45.82,45.79,USD
+2026-12-07,Functions,azure-005,East US,51.52,66.21,USD
+2026-12-07,Functions,azure-006,West Europe,92.71,87.2,USD
+2026-12-07,Functions,azure-007,Central India,51.72,134.81,USD
+2026-12-07,Functions,azure-008,Central India,75.04,127.01,USD
+2026-12-07,Functions,azure-009,West Europe,94.41,32.14,USD
+2026-12-07,Functions,azure-010,Central India,45.38,135.91,USD
+2026-12-07,CDN,azure-001,Central India,26.1,69.58,USD
+2026-12-07,CDN,azure-002,West Europe,90.62,117.08,USD
+2026-12-07,CDN,azure-003,Central India,32.51,169.09,USD
+2026-12-07,CDN,azure-004,West Europe,81.68,135.13,USD
+2026-12-07,CDN,azure-005,Central India,18.21,139.87,USD
+2026-12-07,CDN,azure-006,West Europe,42.66,137.71,USD
+2026-12-07,CDN,azure-007,East US,75.42,105.24,USD
+2026-12-07,CDN,azure-008,West Europe,95.48,185.58,USD
+2026-12-07,CDN,azure-009,East US,13.95,79.4,USD
+2026-12-07,CDN,azure-010,East US,60.89,42.42,USD
+2026-12-08,Virtual Machines,azure-001,Central India,24.59,129.4,USD
+2026-12-08,Virtual Machines,azure-002,West Europe,14.62,37.74,USD
+2026-12-08,Virtual Machines,azure-003,West Europe,79.18,66.84,USD
+2026-12-08,Virtual Machines,azure-004,West Europe,26.26,91.43,USD
+2026-12-08,Virtual Machines,azure-005,Central India,10.32,171.94,USD
+2026-12-08,Virtual Machines,azure-006,Central India,51.28,148.24,USD
+2026-12-08,Virtual Machines,azure-007,West Europe,82.67,164.26,USD
+2026-12-08,Virtual Machines,azure-008,East US,31.41,120.22,USD
+2026-12-08,Virtual Machines,azure-009,East US,50.84,116.82,USD
+2026-12-08,Virtual Machines,azure-010,West Europe,64.01,90.65,USD
+2026-12-08,Storage,azure-001,West Europe,35.03,55.56,USD
+2026-12-08,Storage,azure-002,Central India,14.4,123.9,USD
+2026-12-08,Storage,azure-003,West Europe,41.41,38.39,USD
+2026-12-08,Storage,azure-004,Central India,70.03,37.88,USD
+2026-12-08,Storage,azure-005,East US,39.8,161.17,USD
+2026-12-08,Storage,azure-006,Central India,47.53,27.61,USD
+2026-12-08,Storage,azure-007,West Europe,35.59,43.73,USD
+2026-12-08,Storage,azure-008,West Europe,63.55,129.64,USD
+2026-12-08,Storage,azure-009,Central India,96.97,152.14,USD
+2026-12-08,Storage,azure-010,East US,93.83,145.38,USD
+2026-12-08,SQL Database,azure-001,East US,39.05,28.58,USD
+2026-12-08,SQL Database,azure-002,Central India,78.26,171.76,USD
+2026-12-08,SQL Database,azure-003,Central India,36.35,162.11,USD
+2026-12-08,SQL Database,azure-004,West Europe,87.35,35.95,USD
+2026-12-08,SQL Database,azure-005,East US,57.22,70.6,USD
+2026-12-08,SQL Database,azure-006,West Europe,15.24,135.86,USD
+2026-12-08,SQL Database,azure-007,West Europe,57.61,113.7,USD
+2026-12-08,SQL Database,azure-008,West Europe,71.98,27.61,USD
+2026-12-08,SQL Database,azure-009,West Europe,35.85,178.23,USD
+2026-12-08,SQL Database,azure-010,East US,33.37,120.37,USD
+2026-12-08,Functions,azure-001,West Europe,41.85,114.38,USD
+2026-12-08,Functions,azure-002,West Europe,54.68,35.09,USD
+2026-12-08,Functions,azure-003,East US,54.33,141.79,USD
+2026-12-08,Functions,azure-004,West Europe,30.94,44.02,USD
+2026-12-08,Functions,azure-005,Central India,10.14,63.71,USD
+2026-12-08,Functions,azure-006,West Europe,81.71,16.27,USD
+2026-12-08,Functions,azure-007,Central India,81.96,143.27,USD
+2026-12-08,Functions,azure-008,East US,14.09,189.82,USD
+2026-12-08,Functions,azure-009,West Europe,29.11,74.24,USD
+2026-12-08,Functions,azure-010,West Europe,35.35,126.03,USD
+2026-12-08,CDN,azure-001,East US,37.03,152.65,USD
+2026-12-08,CDN,azure-002,Central India,20.25,109.9,USD
+2026-12-08,CDN,azure-003,East US,75.2,71.32,USD
+2026-12-08,CDN,azure-004,Central India,84.88,121.65,USD
+2026-12-08,CDN,azure-005,East US,93.01,46.53,USD
+2026-12-08,CDN,azure-006,East US,81.75,97.28,USD
+2026-12-08,CDN,azure-007,East US,23.98,126.93,USD
+2026-12-08,CDN,azure-008,West Europe,90.63,93.99,USD
+2026-12-08,CDN,azure-009,East US,93.5,94.32,USD
+2026-12-08,CDN,azure-010,West Europe,36.94,21.97,USD
+2026-12-09,Virtual Machines,azure-001,East US,59.97,141.04,USD
+2026-12-09,Virtual Machines,azure-002,West Europe,71.69,15.33,USD
+2026-12-09,Virtual Machines,azure-003,East US,15.96,154.32,USD
+2026-12-09,Virtual Machines,azure-004,Central India,40.52,38.58,USD
+2026-12-09,Virtual Machines,azure-005,West Europe,85.82,78.79,USD
+2026-12-09,Virtual Machines,azure-006,East US,26.86,113.63,USD
+2026-12-09,Virtual Machines,azure-007,East US,73.47,32.8,USD
+2026-12-09,Virtual Machines,azure-008,Central India,34.43,67.98,USD
+2026-12-09,Virtual Machines,azure-009,Central India,43.44,27.45,USD
+2026-12-09,Virtual Machines,azure-010,East US,29.45,159.64,USD
+2026-12-09,Storage,azure-001,Central India,43.68,65.81,USD
+2026-12-09,Storage,azure-002,Central India,92.2,18.66,USD
+2026-12-09,Storage,azure-003,Central India,81.91,90.99,USD
+2026-12-09,Storage,azure-004,Central India,27.12,173.08,USD
+2026-12-09,Storage,azure-005,West Europe,88.65,176.41,USD
+2026-12-09,Storage,azure-006,East US,22.9,67.24,USD
+2026-12-09,Storage,azure-007,West Europe,70.9,167.18,USD
+2026-12-09,Storage,azure-008,West Europe,13.29,35.62,USD
+2026-12-09,Storage,azure-009,West Europe,20.43,80.99,USD
+2026-12-09,Storage,azure-010,Central India,71.83,67.35,USD
+2026-12-09,SQL Database,azure-001,Central India,40.0,117.78,USD
+2026-12-09,SQL Database,azure-002,Central India,56.85,170.28,USD
+2026-12-09,SQL Database,azure-003,East US,12.02,129.3,USD
+2026-12-09,SQL Database,azure-004,West Europe,90.29,147.01,USD
+2026-12-09,SQL Database,azure-005,Central India,35.79,69.12,USD
+2026-12-09,SQL Database,azure-006,East US,70.4,106.75,USD
+2026-12-09,SQL Database,azure-007,Central India,34.63,60.53,USD
+2026-12-09,SQL Database,azure-008,West Europe,60.37,14.72,USD
+2026-12-09,SQL Database,azure-009,West Europe,41.53,30.22,USD
+2026-12-09,SQL Database,azure-010,Central India,94.9,68.69,USD
+2026-12-09,Functions,azure-001,West Europe,32.03,155.11,USD
+2026-12-09,Functions,azure-002,West Europe,90.3,24.68,USD
+2026-12-09,Functions,azure-003,Central India,21.71,108.22,USD
+2026-12-09,Functions,azure-004,West Europe,14.54,95.79,USD
+2026-12-09,Functions,azure-005,Central India,48.38,80.28,USD
+2026-12-09,Functions,azure-006,West Europe,90.21,43.86,USD
+2026-12-09,Functions,azure-007,West Europe,72.94,124.05,USD
+2026-12-09,Functions,azure-008,East US,39.91,121.7,USD
+2026-12-09,Functions,azure-009,West Europe,82.84,47.27,USD
+2026-12-09,Functions,azure-010,East US,61.1,25.98,USD
+2026-12-09,CDN,azure-001,West Europe,52.14,28.54,USD
+2026-12-09,CDN,azure-002,West Europe,68.0,93.09,USD
+2026-12-09,CDN,azure-003,East US,30.85,148.44,USD
+2026-12-09,CDN,azure-004,West Europe,33.22,51.84,USD
+2026-12-09,CDN,azure-005,Central India,72.97,76.69,USD
+2026-12-09,CDN,azure-006,East US,50.8,130.4,USD
+2026-12-09,CDN,azure-007,East US,20.16,17.39,USD
+2026-12-09,CDN,azure-008,Central India,35.4,97.2,USD
+2026-12-09,CDN,azure-009,West Europe,21.47,74.05,USD
+2026-12-09,CDN,azure-010,West Europe,81.71,30.32,USD
+2026-12-10,Virtual Machines,azure-001,West Europe,16.38,70.0,USD
+2026-12-10,Virtual Machines,azure-002,East US,46.07,65.78,USD
+2026-12-10,Virtual Machines,azure-003,West Europe,31.93,85.59,USD
+2026-12-10,Virtual Machines,azure-004,East US,44.54,40.31,USD
+2026-12-10,Virtual Machines,azure-005,West Europe,63.19,72.65,USD
+2026-12-10,Virtual Machines,azure-006,East US,61.05,151.61,USD
+2026-12-10,Virtual Machines,azure-007,West Europe,31.25,72.91,USD
+2026-12-10,Virtual Machines,azure-008,Central India,76.54,129.94,USD
+2026-12-10,Virtual Machines,azure-009,East US,20.29,138.72,USD
+2026-12-10,Virtual Machines,azure-010,East US,59.96,118.1,USD
+2026-12-10,Storage,azure-001,Central India,37.72,158.32,USD
+2026-12-10,Storage,azure-002,West Europe,19.79,84.23,USD
+2026-12-10,Storage,azure-003,East US,39.47,156.9,USD
+2026-12-10,Storage,azure-004,Central India,18.15,126.81,USD
+2026-12-10,Storage,azure-005,West Europe,91.29,157.43,USD
+2026-12-10,Storage,azure-006,Central India,78.14,125.23,USD
+2026-12-10,Storage,azure-007,East US,57.81,129.64,USD
+2026-12-10,Storage,azure-008,West Europe,50.24,81.42,USD
+2026-12-10,Storage,azure-009,East US,36.98,48.61,USD
+2026-12-10,Storage,azure-010,West Europe,37.41,153.39,USD
+2026-12-10,SQL Database,azure-001,East US,74.6,179.91,USD
+2026-12-10,SQL Database,azure-002,Central India,62.45,174.89,USD
+2026-12-10,SQL Database,azure-003,West Europe,46.38,120.85,USD
+2026-12-10,SQL Database,azure-004,East US,15.62,34.7,USD
+2026-12-10,SQL Database,azure-005,Central India,10.08,172.39,USD
+2026-12-10,SQL Database,azure-006,East US,19.87,111.69,USD
+2026-12-10,SQL Database,azure-007,Central India,31.17,62.23,USD
+2026-12-10,SQL Database,azure-008,East US,66.27,137.0,USD
+2026-12-10,SQL Database,azure-009,East US,44.34,138.7,USD
+2026-12-10,SQL Database,azure-010,West Europe,25.61,109.03,USD
+2026-12-10,Functions,azure-001,West Europe,44.61,36.75,USD
+2026-12-10,Functions,azure-002,East US,23.88,176.56,USD
+2026-12-10,Functions,azure-003,West Europe,21.3,189.55,USD
+2026-12-10,Functions,azure-004,West Europe,11.41,14.07,USD
+2026-12-10,Functions,azure-005,East US,69.21,140.4,USD
+2026-12-10,Functions,azure-006,Central India,17.62,185.55,USD
+2026-12-10,Functions,azure-007,East US,87.41,126.32,USD
+2026-12-10,Functions,azure-008,West Europe,64.4,171.06,USD
+2026-12-10,Functions,azure-009,Central India,50.9,87.78,USD
+2026-12-10,Functions,azure-010,East US,44.62,87.49,USD
+2026-12-10,CDN,azure-001,East US,64.41,52.18,USD
+2026-12-10,CDN,azure-002,West Europe,31.31,114.87,USD
+2026-12-10,CDN,azure-003,East US,93.39,101.31,USD
+2026-12-10,CDN,azure-004,Central India,98.04,114.59,USD
+2026-12-10,CDN,azure-005,West Europe,43.17,113.13,USD
+2026-12-10,CDN,azure-006,West Europe,17.21,115.29,USD
+2026-12-10,CDN,azure-007,West Europe,98.52,141.97,USD
+2026-12-10,CDN,azure-008,East US,51.84,187.09,USD
+2026-12-10,CDN,azure-009,West Europe,17.96,25.93,USD
+2026-12-10,CDN,azure-010,West Europe,69.74,96.1,USD
+2026-12-11,Virtual Machines,azure-001,West Europe,67.03,131.03,USD
+2026-12-11,Virtual Machines,azure-002,East US,65.17,154.06,USD
+2026-12-11,Virtual Machines,azure-003,West Europe,80.07,172.84,USD
+2026-12-11,Virtual Machines,azure-004,West Europe,91.54,95.46,USD
+2026-12-11,Virtual Machines,azure-005,East US,47.89,114.17,USD
+2026-12-11,Virtual Machines,azure-006,East US,36.03,182.98,USD
+2026-12-11,Virtual Machines,azure-007,West Europe,77.45,18.29,USD
+2026-12-11,Virtual Machines,azure-008,West Europe,33.44,141.4,USD
+2026-12-11,Virtual Machines,azure-009,West Europe,25.22,124.02,USD
+2026-12-11,Virtual Machines,azure-010,East US,82.8,21.19,USD
+2026-12-11,Storage,azure-001,East US,53.63,123.13,USD
+2026-12-11,Storage,azure-002,Central India,86.63,34.57,USD
+2026-12-11,Storage,azure-003,Central India,65.42,61.46,USD
+2026-12-11,Storage,azure-004,East US,11.28,60.99,USD
+2026-12-11,Storage,azure-005,Central India,91.91,31.86,USD
+2026-12-11,Storage,azure-006,West Europe,50.2,143.54,USD
+2026-12-11,Storage,azure-007,East US,80.43,155.8,USD
+2026-12-11,Storage,azure-008,Central India,81.94,54.04,USD
+2026-12-11,Storage,azure-009,East US,98.57,165.44,USD
+2026-12-11,Storage,azure-010,West Europe,94.05,184.19,USD
+2026-12-11,SQL Database,azure-001,East US,77.75,39.44,USD
+2026-12-11,SQL Database,azure-002,East US,31.42,85.5,USD
+2026-12-11,SQL Database,azure-003,West Europe,25.06,90.35,USD
+2026-12-11,SQL Database,azure-004,East US,14.89,114.84,USD
+2026-12-11,SQL Database,azure-005,Central India,14.73,59.06,USD
+2026-12-11,SQL Database,azure-006,East US,37.12,94.59,USD
+2026-12-11,SQL Database,azure-007,West Europe,31.03,144.81,USD
+2026-12-11,SQL Database,azure-008,East US,52.71,133.66,USD
+2026-12-11,SQL Database,azure-009,East US,11.07,37.84,USD
+2026-12-11,SQL Database,azure-010,East US,44.38,177.05,USD
+2026-12-11,Functions,azure-001,West Europe,71.46,68.19,USD
+2026-12-11,Functions,azure-002,West Europe,67.37,19.3,USD
+2026-12-11,Functions,azure-003,East US,64.94,182.2,USD
+2026-12-11,Functions,azure-004,East US,40.15,128.07,USD
+2026-12-11,Functions,azure-005,Central India,32.98,59.54,USD
+2026-12-11,Functions,azure-006,East US,79.58,115.98,USD
+2026-12-11,Functions,azure-007,West Europe,70.47,145.34,USD
+2026-12-11,Functions,azure-008,West Europe,40.37,149.15,USD
+2026-12-11,Functions,azure-009,Central India,38.19,134.87,USD
+2026-12-11,Functions,azure-010,Central India,84.85,13.88,USD
+2026-12-11,CDN,azure-001,Central India,57.27,14.13,USD
+2026-12-11,CDN,azure-002,East US,29.75,134.02,USD
+2026-12-11,CDN,azure-003,Central India,13.06,62.43,USD
+2026-12-11,CDN,azure-004,Central India,94.47,122.25,USD
+2026-12-11,CDN,azure-005,Central India,95.54,128.88,USD
+2026-12-11,CDN,azure-006,West Europe,96.2,125.58,USD
+2026-12-11,CDN,azure-007,West Europe,21.69,27.38,USD
+2026-12-11,CDN,azure-008,West Europe,60.95,128.84,USD
+2026-12-11,CDN,azure-009,Central India,72.61,184.16,USD
+2026-12-11,CDN,azure-010,East US,69.44,57.09,USD
+2026-12-12,Virtual Machines,azure-001,East US,93.04,25.48,USD
+2026-12-12,Virtual Machines,azure-002,East US,72.3,61.2,USD
+2026-12-12,Virtual Machines,azure-003,East US,33.16,130.83,USD
+2026-12-12,Virtual Machines,azure-004,East US,79.94,150.97,USD
+2026-12-12,Virtual Machines,azure-005,East US,99.64,80.14,USD
+2026-12-12,Virtual Machines,azure-006,East US,26.01,57.97,USD
+2026-12-12,Virtual Machines,azure-007,Central India,64.93,24.35,USD
+2026-12-12,Virtual Machines,azure-008,East US,19.76,43.76,USD
+2026-12-12,Virtual Machines,azure-009,East US,29.65,108.23,USD
+2026-12-12,Virtual Machines,azure-010,East US,74.39,126.51,USD
+2026-12-12,Storage,azure-001,Central India,16.34,30.39,USD
+2026-12-12,Storage,azure-002,East US,11.69,141.5,USD
+2026-12-12,Storage,azure-003,West Europe,67.63,100.59,USD
+2026-12-12,Storage,azure-004,West Europe,45.14,178.06,USD
+2026-12-12,Storage,azure-005,East US,91.42,38.99,USD
+2026-12-12,Storage,azure-006,West Europe,73.68,114.29,USD
+2026-12-12,Storage,azure-007,East US,49.25,149.24,USD
+2026-12-12,Storage,azure-008,Central India,58.61,162.24,USD
+2026-12-12,Storage,azure-009,West Europe,83.62,12.59,USD
+2026-12-12,Storage,azure-010,West Europe,58.18,97.81,USD
+2026-12-12,SQL Database,azure-001,East US,71.37,188.51,USD
+2026-12-12,SQL Database,azure-002,West Europe,99.73,83.31,USD
+2026-12-12,SQL Database,azure-003,East US,58.12,127.18,USD
+2026-12-12,SQL Database,azure-004,Central India,85.71,183.04,USD
+2026-12-12,SQL Database,azure-005,East US,68.3,147.36,USD
+2026-12-12,SQL Database,azure-006,Central India,97.08,43.44,USD
+2026-12-12,SQL Database,azure-007,East US,72.63,129.61,USD
+2026-12-12,SQL Database,azure-008,West Europe,72.0,171.57,USD
+2026-12-12,SQL Database,azure-009,West Europe,49.42,98.6,USD
+2026-12-12,SQL Database,azure-010,Central India,27.38,45.72,USD
+2026-12-12,Functions,azure-001,West Europe,31.46,140.11,USD
+2026-12-12,Functions,azure-002,West Europe,67.91,81.2,USD
+2026-12-12,Functions,azure-003,East US,96.99,100.94,USD
+2026-12-12,Functions,azure-004,East US,15.04,14.92,USD
+2026-12-12,Functions,azure-005,Central India,46.5,152.22,USD
+2026-12-12,Functions,azure-006,West Europe,70.06,49.68,USD
+2026-12-12,Functions,azure-007,West Europe,88.32,93.59,USD
+2026-12-12,Functions,azure-008,West Europe,62.14,107.51,USD
+2026-12-12,Functions,azure-009,Central India,76.19,176.62,USD
+2026-12-12,Functions,azure-010,Central India,52.41,99.02,USD
+2026-12-12,CDN,azure-001,Central India,31.84,175.41,USD
+2026-12-12,CDN,azure-002,Central India,25.5,127.48,USD
+2026-12-12,CDN,azure-003,East US,83.87,20.89,USD
+2026-12-12,CDN,azure-004,West Europe,25.36,29.32,USD
+2026-12-12,CDN,azure-005,Central India,20.28,117.21,USD
+2026-12-12,CDN,azure-006,West Europe,29.85,117.91,USD
+2026-12-12,CDN,azure-007,East US,40.36,155.19,USD
+2026-12-12,CDN,azure-008,West Europe,71.06,160.79,USD
+2026-12-12,CDN,azure-009,West Europe,61.84,69.71,USD
+2026-12-12,CDN,azure-010,Central India,78.78,36.44,USD
+2026-12-13,Virtual Machines,azure-001,East US,15.69,117.57,USD
+2026-12-13,Virtual Machines,azure-002,East US,25.12,60.75,USD
+2026-12-13,Virtual Machines,azure-003,Central India,49.48,77.85,USD
+2026-12-13,Virtual Machines,azure-004,Central India,22.0,176.77,USD
+2026-12-13,Virtual Machines,azure-005,West Europe,65.12,152.81,USD
+2026-12-13,Virtual Machines,azure-006,Central India,89.17,150.42,USD
+2026-12-13,Virtual Machines,azure-007,Central India,26.15,26.37,USD
+2026-12-13,Virtual Machines,azure-008,West Europe,63.44,27.87,USD
+2026-12-13,Virtual Machines,azure-009,West Europe,82.67,62.5,USD
+2026-12-13,Virtual Machines,azure-010,West Europe,21.42,149.52,USD
+2026-12-13,Storage,azure-001,East US,57.08,37.47,USD
+2026-12-13,Storage,azure-002,Central India,64.95,85.34,USD
+2026-12-13,Storage,azure-003,Central India,74.55,18.7,USD
+2026-12-13,Storage,azure-004,Central India,66.45,120.94,USD
+2026-12-13,Storage,azure-005,East US,47.69,151.3,USD
+2026-12-13,Storage,azure-006,Central India,20.58,111.27,USD
+2026-12-13,Storage,azure-007,Central India,65.7,106.38,USD
+2026-12-13,Storage,azure-008,West Europe,55.68,165.57,USD
+2026-12-13,Storage,azure-009,West Europe,69.34,94.63,USD
+2026-12-13,Storage,azure-010,Central India,20.14,61.2,USD
+2026-12-13,SQL Database,azure-001,East US,54.78,38.56,USD
+2026-12-13,SQL Database,azure-002,Central India,14.86,40.44,USD
+2026-12-13,SQL Database,azure-003,Central India,49.12,76.83,USD
+2026-12-13,SQL Database,azure-004,East US,13.9,71.5,USD
+2026-12-13,SQL Database,azure-005,West Europe,25.83,143.79,USD
+2026-12-13,SQL Database,azure-006,East US,56.34,151.82,USD
+2026-12-13,SQL Database,azure-007,Central India,74.93,24.61,USD
+2026-12-13,SQL Database,azure-008,East US,47.72,117.5,USD
+2026-12-13,SQL Database,azure-009,East US,30.71,144.98,USD
+2026-12-13,SQL Database,azure-010,Central India,18.83,31.6,USD
+2026-12-13,Functions,azure-001,Central India,43.8,143.32,USD
+2026-12-13,Functions,azure-002,East US,62.66,51.28,USD
+2026-12-13,Functions,azure-003,East US,23.04,21.67,USD
+2026-12-13,Functions,azure-004,East US,26.03,177.16,USD
+2026-12-13,Functions,azure-005,East US,74.78,78.48,USD
+2026-12-13,Functions,azure-006,East US,28.2,124.5,USD
+2026-12-13,Functions,azure-007,West Europe,61.18,34.64,USD
+2026-12-13,Functions,azure-008,Central India,86.65,61.95,USD
+2026-12-13,Functions,azure-009,Central India,78.43,93.63,USD
+2026-12-13,Functions,azure-010,East US,64.33,51.13,USD
+2026-12-13,CDN,azure-001,West Europe,95.75,152.54,USD
+2026-12-13,CDN,azure-002,West Europe,97.31,173.19,USD
+2026-12-13,CDN,azure-003,Central India,47.05,164.19,USD
+2026-12-13,CDN,azure-004,Central India,63.24,104.87,USD
+2026-12-13,CDN,azure-005,East US,11.31,160.98,USD
+2026-12-13,CDN,azure-006,Central India,32.3,88.2,USD
+2026-12-13,CDN,azure-007,Central India,90.26,89.3,USD
+2026-12-13,CDN,azure-008,Central India,92.24,117.34,USD
+2026-12-13,CDN,azure-009,East US,98.22,171.89,USD
+2026-12-13,CDN,azure-010,East US,76.01,19.13,USD
+2026-12-14,Virtual Machines,azure-001,East US,57.8,101.75,USD
+2026-12-14,Virtual Machines,azure-002,West Europe,83.92,97.31,USD
+2026-12-14,Virtual Machines,azure-003,Central India,17.48,92.53,USD
+2026-12-14,Virtual Machines,azure-004,West Europe,75.86,146.05,USD
+2026-12-14,Virtual Machines,azure-005,Central India,42.26,181.09,USD
+2026-12-14,Virtual Machines,azure-006,Central India,11.43,54.55,USD
+2026-12-14,Virtual Machines,azure-007,Central India,73.3,131.09,USD
+2026-12-14,Virtual Machines,azure-008,West Europe,62.53,164.71,USD
+2026-12-14,Virtual Machines,azure-009,East US,79.47,185.8,USD
+2026-12-14,Virtual Machines,azure-010,East US,26.65,167.61,USD
+2026-12-14,Storage,azure-001,West Europe,51.79,167.14,USD
+2026-12-14,Storage,azure-002,West Europe,16.36,124.75,USD
+2026-12-14,Storage,azure-003,East US,57.78,171.03,USD
+2026-12-14,Storage,azure-004,East US,72.82,64.79,USD
+2026-12-14,Storage,azure-005,West Europe,81.5,121.03,USD
+2026-12-14,Storage,azure-006,Central India,65.84,152.21,USD
+2026-12-14,Storage,azure-007,Central India,56.33,71.75,USD
+2026-12-14,Storage,azure-008,East US,89.92,173.98,USD
+2026-12-14,Storage,azure-009,East US,51.88,31.75,USD
+2026-12-14,Storage,azure-010,East US,25.77,19.28,USD
+2026-12-14,SQL Database,azure-001,Central India,60.47,111.46,USD
+2026-12-14,SQL Database,azure-002,Central India,98.31,149.7,USD
+2026-12-14,SQL Database,azure-003,Central India,68.41,54.48,USD
+2026-12-14,SQL Database,azure-004,West Europe,88.4,143.25,USD
+2026-12-14,SQL Database,azure-005,West Europe,78.48,137.11,USD
+2026-12-14,SQL Database,azure-006,East US,55.32,69.04,USD
+2026-12-14,SQL Database,azure-007,Central India,15.7,87.28,USD
+2026-12-14,SQL Database,azure-008,East US,55.13,73.45,USD
+2026-12-14,SQL Database,azure-009,East US,73.88,159.66,USD
+2026-12-14,SQL Database,azure-010,West Europe,90.95,132.74,USD
+2026-12-14,Functions,azure-001,East US,81.99,92.45,USD
+2026-12-14,Functions,azure-002,Central India,26.95,180.28,USD
+2026-12-14,Functions,azure-003,Central India,17.22,169.35,USD
+2026-12-14,Functions,azure-004,East US,96.24,171.83,USD
+2026-12-14,Functions,azure-005,Central India,34.83,25.7,USD
+2026-12-14,Functions,azure-006,East US,23.54,136.08,USD
+2026-12-14,Functions,azure-007,West Europe,12.04,48.36,USD
+2026-12-14,Functions,azure-008,West Europe,58.73,86.14,USD
+2026-12-14,Functions,azure-009,East US,47.81,35.5,USD
+2026-12-14,Functions,azure-010,Central India,36.24,143.31,USD
+2026-12-14,CDN,azure-001,Central India,85.15,23.21,USD
+2026-12-14,CDN,azure-002,East US,47.05,104.49,USD
+2026-12-14,CDN,azure-003,West Europe,80.81,73.02,USD
+2026-12-14,CDN,azure-004,West Europe,72.72,98.53,USD
+2026-12-14,CDN,azure-005,East US,51.22,161.86,USD
+2026-12-14,CDN,azure-006,East US,25.46,112.97,USD
+2026-12-14,CDN,azure-007,East US,43.47,58.28,USD
+2026-12-14,CDN,azure-008,Central India,23.35,63.29,USD
+2026-12-14,CDN,azure-009,Central India,65.68,62.62,USD
+2026-12-14,CDN,azure-010,West Europe,35.67,40.62,USD
+2026-12-15,Virtual Machines,azure-001,West Europe,72.36,185.23,USD
+2026-12-15,Virtual Machines,azure-002,Central India,24.51,130.61,USD
+2026-12-15,Virtual Machines,azure-003,East US,61.71,32.81,USD
+2026-12-15,Virtual Machines,azure-004,East US,26.6,90.48,USD
+2026-12-15,Virtual Machines,azure-005,Central India,69.9,112.12,USD
+2026-12-15,Virtual Machines,azure-006,Central India,43.56,186.09,USD
+2026-12-15,Virtual Machines,azure-007,Central India,58.03,108.1,USD
+2026-12-15,Virtual Machines,azure-008,Central India,46.41,33.63,USD
+2026-12-15,Virtual Machines,azure-009,Central India,95.3,100.9,USD
+2026-12-15,Virtual Machines,azure-010,Central India,10.39,177.15,USD
+2026-12-15,Storage,azure-001,West Europe,39.82,143.45,USD
+2026-12-15,Storage,azure-002,East US,90.64,137.57,USD
+2026-12-15,Storage,azure-003,West Europe,70.02,184.59,USD
+2026-12-15,Storage,azure-004,West Europe,91.62,154.32,USD
+2026-12-15,Storage,azure-005,West Europe,20.11,90.69,USD
+2026-12-15,Storage,azure-006,Central India,22.55,97.26,USD
+2026-12-15,Storage,azure-007,East US,12.23,110.07,USD
+2026-12-15,Storage,azure-008,Central India,50.14,121.92,USD
+2026-12-15,Storage,azure-009,Central India,64.73,28.46,USD
+2026-12-15,Storage,azure-010,West Europe,29.99,46.74,USD
+2026-12-15,SQL Database,azure-001,East US,27.61,178.55,USD
+2026-12-15,SQL Database,azure-002,East US,70.94,26.88,USD
+2026-12-15,SQL Database,azure-003,West Europe,45.5,182.46,USD
+2026-12-15,SQL Database,azure-004,West Europe,64.46,99.3,USD
+2026-12-15,SQL Database,azure-005,West Europe,42.5,179.93,USD
+2026-12-15,SQL Database,azure-006,East US,43.27,38.33,USD
+2026-12-15,SQL Database,azure-007,East US,41.04,78.36,USD
+2026-12-15,SQL Database,azure-008,East US,88.69,66.84,USD
+2026-12-15,SQL Database,azure-009,West Europe,89.9,27.59,USD
+2026-12-15,SQL Database,azure-010,East US,82.33,143.99,USD
+2026-12-15,Functions,azure-001,West Europe,97.33,63.38,USD
+2026-12-15,Functions,azure-002,East US,22.56,87.44,USD
+2026-12-15,Functions,azure-003,Central India,22.93,116.52,USD
+2026-12-15,Functions,azure-004,West Europe,98.8,65.98,USD
+2026-12-15,Functions,azure-005,West Europe,78.05,23.77,USD
+2026-12-15,Functions,azure-006,East US,67.49,27.74,USD
+2026-12-15,Functions,azure-007,Central India,60.02,60.65,USD
+2026-12-15,Functions,azure-008,Central India,27.93,138.42,USD
+2026-12-15,Functions,azure-009,East US,59.85,160.15,USD
+2026-12-15,Functions,azure-010,East US,85.11,19.52,USD
+2026-12-15,CDN,azure-001,West Europe,76.59,66.1,USD
+2026-12-15,CDN,azure-002,Central India,23.86,51.96,USD
+2026-12-15,CDN,azure-003,West Europe,85.08,65.43,USD
+2026-12-15,CDN,azure-004,West Europe,69.93,96.11,USD
+2026-12-15,CDN,azure-005,Central India,54.27,63.21,USD
+2026-12-15,CDN,azure-006,Central India,12.56,134.44,USD
+2026-12-15,CDN,azure-007,East US,99.49,148.12,USD
+2026-12-15,CDN,azure-008,West Europe,42.56,23.88,USD
+2026-12-15,CDN,azure-009,East US,88.15,97.53,USD
+2026-12-15,CDN,azure-010,East US,97.68,123.78,USD
+2026-12-16,Virtual Machines,azure-001,East US,56.13,157.65,USD
+2026-12-16,Virtual Machines,azure-002,East US,24.66,114.4,USD
+2026-12-16,Virtual Machines,azure-003,East US,51.49,22.41,USD
+2026-12-16,Virtual Machines,azure-004,East US,24.7,135.4,USD
+2026-12-16,Virtual Machines,azure-005,East US,67.26,60.54,USD
+2026-12-16,Virtual Machines,azure-006,Central India,36.09,182.02,USD
+2026-12-16,Virtual Machines,azure-007,Central India,56.25,106.27,USD
+2026-12-16,Virtual Machines,azure-008,Central India,78.82,148.43,USD
+2026-12-16,Virtual Machines,azure-009,Central India,58.93,118.58,USD
+2026-12-16,Virtual Machines,azure-010,West Europe,81.99,167.29,USD
+2026-12-16,Storage,azure-001,West Europe,71.95,60.32,USD
+2026-12-16,Storage,azure-002,West Europe,41.65,29.06,USD
+2026-12-16,Storage,azure-003,Central India,56.64,37.58,USD
+2026-12-16,Storage,azure-004,East US,47.08,78.4,USD
+2026-12-16,Storage,azure-005,Central India,19.22,175.92,USD
+2026-12-16,Storage,azure-006,Central India,84.84,39.51,USD
+2026-12-16,Storage,azure-007,West Europe,65.21,153.53,USD
+2026-12-16,Storage,azure-008,West Europe,86.15,159.99,USD
+2026-12-16,Storage,azure-009,West Europe,78.07,138.83,USD
+2026-12-16,Storage,azure-010,East US,92.44,32.29,USD
+2026-12-16,SQL Database,azure-001,Central India,93.11,32.75,USD
+2026-12-16,SQL Database,azure-002,East US,72.19,97.35,USD
+2026-12-16,SQL Database,azure-003,East US,90.08,36.74,USD
+2026-12-16,SQL Database,azure-004,East US,25.5,118.38,USD
+2026-12-16,SQL Database,azure-005,West Europe,83.31,66.23,USD
+2026-12-16,SQL Database,azure-006,West Europe,22.81,51.58,USD
+2026-12-16,SQL Database,azure-007,Central India,28.89,52.33,USD
+2026-12-16,SQL Database,azure-008,East US,72.17,186.64,USD
+2026-12-16,SQL Database,azure-009,Central India,11.69,151.56,USD
+2026-12-16,SQL Database,azure-010,East US,13.83,98.2,USD
+2026-12-16,Functions,azure-001,West Europe,56.21,31.19,USD
+2026-12-16,Functions,azure-002,Central India,91.77,22.55,USD
+2026-12-16,Functions,azure-003,East US,70.08,19.7,USD
+2026-12-16,Functions,azure-004,Central India,92.81,146.31,USD
+2026-12-16,Functions,azure-005,Central India,26.63,48.56,USD
+2026-12-16,Functions,azure-006,Central India,23.1,74.57,USD
+2026-12-16,Functions,azure-007,East US,95.39,144.82,USD
+2026-12-16,Functions,azure-008,Central India,86.96,73.91,USD
+2026-12-16,Functions,azure-009,West Europe,31.76,150.98,USD
+2026-12-16,Functions,azure-010,Central India,83.76,113.5,USD
+2026-12-16,CDN,azure-001,West Europe,29.53,147.86,USD
+2026-12-16,CDN,azure-002,East US,25.46,46.1,USD
+2026-12-16,CDN,azure-003,Central India,97.62,146.22,USD
+2026-12-16,CDN,azure-004,Central India,92.84,29.57,USD
+2026-12-16,CDN,azure-005,East US,42.98,163.53,USD
+2026-12-16,CDN,azure-006,East US,70.62,116.91,USD
+2026-12-16,CDN,azure-007,East US,98.32,31.1,USD
+2026-12-16,CDN,azure-008,West Europe,30.48,87.49,USD
+2026-12-16,CDN,azure-009,East US,21.13,32.09,USD
+2026-12-16,CDN,azure-010,Central India,54.62,31.64,USD
+2026-12-17,Virtual Machines,azure-001,East US,60.14,76.3,USD
+2026-12-17,Virtual Machines,azure-002,East US,54.43,19.23,USD
+2026-12-17,Virtual Machines,azure-003,East US,64.04,80.49,USD
+2026-12-17,Virtual Machines,azure-004,East US,30.33,67.54,USD
+2026-12-17,Virtual Machines,azure-005,East US,26.99,84.5,USD
+2026-12-17,Virtual Machines,azure-006,East US,94.52,24.39,USD
+2026-12-17,Virtual Machines,azure-007,Central India,99.89,77.4,USD
+2026-12-17,Virtual Machines,azure-008,Central India,45.67,99.51,USD
+2026-12-17,Virtual Machines,azure-009,West Europe,17.65,105.03,USD
+2026-12-17,Virtual Machines,azure-010,East US,72.55,37.52,USD
+2026-12-17,Storage,azure-001,West Europe,93.28,186.01,USD
+2026-12-17,Storage,azure-002,Central India,42.73,186.06,USD
+2026-12-17,Storage,azure-003,Central India,63.55,47.44,USD
+2026-12-17,Storage,azure-004,Central India,30.96,188.34,USD
+2026-12-17,Storage,azure-005,East US,35.07,87.6,USD
+2026-12-17,Storage,azure-006,West Europe,63.43,139.0,USD
+2026-12-17,Storage,azure-007,West Europe,94.89,146.62,USD
+2026-12-17,Storage,azure-008,West Europe,64.28,75.39,USD
+2026-12-17,Storage,azure-009,East US,56.03,83.99,USD
+2026-12-17,Storage,azure-010,East US,19.72,38.23,USD
+2026-12-17,SQL Database,azure-001,East US,30.77,56.62,USD
+2026-12-17,SQL Database,azure-002,Central India,18.96,179.75,USD
+2026-12-17,SQL Database,azure-003,Central India,54.83,21.41,USD
+2026-12-17,SQL Database,azure-004,Central India,44.44,16.76,USD
+2026-12-17,SQL Database,azure-005,Central India,37.25,132.9,USD
+2026-12-17,SQL Database,azure-006,Central India,69.5,122.94,USD
+2026-12-17,SQL Database,azure-007,East US,81.35,104.55,USD
+2026-12-17,SQL Database,azure-008,West Europe,54.81,47.94,USD
+2026-12-17,SQL Database,azure-009,West Europe,40.93,101.85,USD
+2026-12-17,SQL Database,azure-010,West Europe,11.59,165.02,USD
+2026-12-17,Functions,azure-001,East US,89.21,147.99,USD
+2026-12-17,Functions,azure-002,East US,38.31,33.21,USD
+2026-12-17,Functions,azure-003,East US,13.24,78.99,USD
+2026-12-17,Functions,azure-004,West Europe,87.43,43.48,USD
+2026-12-17,Functions,azure-005,West Europe,24.77,65.94,USD
+2026-12-17,Functions,azure-006,East US,74.42,88.66,USD
+2026-12-17,Functions,azure-007,Central India,61.2,98.77,USD
+2026-12-17,Functions,azure-008,West Europe,71.68,99.32,USD
+2026-12-17,Functions,azure-009,East US,60.6,113.85,USD
+2026-12-17,Functions,azure-010,Central India,45.22,39.82,USD
+2026-12-17,CDN,azure-001,East US,65.52,100.06,USD
+2026-12-17,CDN,azure-002,East US,38.84,74.79,USD
+2026-12-17,CDN,azure-003,Central India,21.54,17.01,USD
+2026-12-17,CDN,azure-004,West Europe,62.56,77.22,USD
+2026-12-17,CDN,azure-005,West Europe,40.71,148.2,USD
+2026-12-17,CDN,azure-006,East US,99.28,29.33,USD
+2026-12-17,CDN,azure-007,Central India,69.51,85.32,USD
+2026-12-17,CDN,azure-008,West Europe,38.09,56.08,USD
+2026-12-17,CDN,azure-009,West Europe,15.9,27.12,USD
+2026-12-17,CDN,azure-010,East US,25.28,66.27,USD
+2026-12-18,Virtual Machines,azure-001,Central India,51.48,107.84,USD
+2026-12-18,Virtual Machines,azure-002,West Europe,56.33,165.68,USD
+2026-12-18,Virtual Machines,azure-003,Central India,72.64,86.97,USD
+2026-12-18,Virtual Machines,azure-004,East US,44.0,116.66,USD
+2026-12-18,Virtual Machines,azure-005,West Europe,18.8,81.47,USD
+2026-12-18,Virtual Machines,azure-006,West Europe,70.76,98.93,USD
+2026-12-18,Virtual Machines,azure-007,West Europe,83.03,71.8,USD
+2026-12-18,Virtual Machines,azure-008,Central India,65.33,130.79,USD
+2026-12-18,Virtual Machines,azure-009,East US,28.16,76.67,USD
+2026-12-18,Virtual Machines,azure-010,Central India,85.63,125.11,USD
+2026-12-18,Storage,azure-001,East US,33.86,107.38,USD
+2026-12-18,Storage,azure-002,West Europe,46.18,64.92,USD
+2026-12-18,Storage,azure-003,West Europe,96.21,52.21,USD
+2026-12-18,Storage,azure-004,West Europe,18.53,139.75,USD
+2026-12-18,Storage,azure-005,Central India,60.98,71.96,USD
+2026-12-18,Storage,azure-006,East US,28.88,106.53,USD
+2026-12-18,Storage,azure-007,West Europe,84.14,153.63,USD
+2026-12-18,Storage,azure-008,East US,48.96,101.83,USD
+2026-12-18,Storage,azure-009,Central India,47.29,108.11,USD
+2026-12-18,Storage,azure-010,West Europe,50.79,56.73,USD
+2026-12-18,SQL Database,azure-001,Central India,89.28,147.89,USD
+2026-12-18,SQL Database,azure-002,West Europe,87.64,123.76,USD
+2026-12-18,SQL Database,azure-003,Central India,69.47,114.68,USD
+2026-12-18,SQL Database,azure-004,East US,34.11,158.66,USD
+2026-12-18,SQL Database,azure-005,West Europe,86.75,125.55,USD
+2026-12-18,SQL Database,azure-006,West Europe,75.4,173.42,USD
+2026-12-18,SQL Database,azure-007,Central India,42.78,22.66,USD
+2026-12-18,SQL Database,azure-008,Central India,77.18,38.3,USD
+2026-12-18,SQL Database,azure-009,East US,46.92,148.26,USD
+2026-12-18,SQL Database,azure-010,Central India,67.05,165.11,USD
+2026-12-18,Functions,azure-001,East US,84.13,162.58,USD
+2026-12-18,Functions,azure-002,East US,71.82,127.0,USD
+2026-12-18,Functions,azure-003,Central India,20.22,54.03,USD
+2026-12-18,Functions,azure-004,Central India,81.73,46.16,USD
+2026-12-18,Functions,azure-005,East US,60.38,67.28,USD
+2026-12-18,Functions,azure-006,West Europe,91.51,89.63,USD
+2026-12-18,Functions,azure-007,East US,22.28,47.95,USD
+2026-12-18,Functions,azure-008,East US,69.28,57.99,USD
+2026-12-18,Functions,azure-009,Central India,96.74,43.33,USD
+2026-12-18,Functions,azure-010,Central India,14.98,98.48,USD
+2026-12-18,CDN,azure-001,East US,64.14,171.58,USD
+2026-12-18,CDN,azure-002,East US,90.71,166.36,USD
+2026-12-18,CDN,azure-003,Central India,45.72,131.56,USD
+2026-12-18,CDN,azure-004,Central India,31.24,161.49,USD
+2026-12-18,CDN,azure-005,West Europe,93.96,113.63,USD
+2026-12-18,CDN,azure-006,West Europe,95.47,104.91,USD
+2026-12-18,CDN,azure-007,East US,54.68,177.82,USD
+2026-12-18,CDN,azure-008,West Europe,21.0,28.06,USD
+2026-12-18,CDN,azure-009,East US,84.91,155.59,USD
+2026-12-18,CDN,azure-010,West Europe,76.96,143.23,USD
+2026-12-19,Virtual Machines,azure-001,Central India,22.99,178.52,USD
+2026-12-19,Virtual Machines,azure-002,East US,49.55,43.18,USD
+2026-12-19,Virtual Machines,azure-003,West Europe,15.03,57.27,USD
+2026-12-19,Virtual Machines,azure-004,West Europe,95.38,106.96,USD
+2026-12-19,Virtual Machines,azure-005,East US,52.74,68.34,USD
+2026-12-19,Virtual Machines,azure-006,East US,89.15,55.85,USD
+2026-12-19,Virtual Machines,azure-007,East US,52.77,178.78,USD
+2026-12-19,Virtual Machines,azure-008,East US,11.9,77.46,USD
+2026-12-19,Virtual Machines,azure-009,West Europe,13.13,184.09,USD
+2026-12-19,Virtual Machines,azure-010,Central India,72.16,143.62,USD
+2026-12-19,Storage,azure-001,Central India,32.77,152.41,USD
+2026-12-19,Storage,azure-002,West Europe,96.26,80.47,USD
+2026-12-19,Storage,azure-003,West Europe,20.98,76.59,USD
+2026-12-19,Storage,azure-004,East US,44.96,166.32,USD
+2026-12-19,Storage,azure-005,East US,93.48,173.94,USD
+2026-12-19,Storage,azure-006,East US,18.12,175.39,USD
+2026-12-19,Storage,azure-007,Central India,36.77,158.44,USD
+2026-12-19,Storage,azure-008,Central India,92.43,164.98,USD
+2026-12-19,Storage,azure-009,West Europe,46.57,124.38,USD
+2026-12-19,Storage,azure-010,Central India,84.09,18.03,USD
+2026-12-19,SQL Database,azure-001,East US,76.32,179.41,USD
+2026-12-19,SQL Database,azure-002,East US,74.56,176.92,USD
+2026-12-19,SQL Database,azure-003,Central India,84.2,168.06,USD
+2026-12-19,SQL Database,azure-004,West Europe,15.97,136.33,USD
+2026-12-19,SQL Database,azure-005,West Europe,83.21,86.91,USD
+2026-12-19,SQL Database,azure-006,East US,72.57,143.33,USD
+2026-12-19,SQL Database,azure-007,West Europe,67.74,147.63,USD
+2026-12-19,SQL Database,azure-008,West Europe,22.25,124.17,USD
+2026-12-19,SQL Database,azure-009,West Europe,37.5,83.32,USD
+2026-12-19,SQL Database,azure-010,Central India,24.2,114.49,USD
+2026-12-19,Functions,azure-001,West Europe,78.68,103.91,USD
+2026-12-19,Functions,azure-002,West Europe,46.93,162.76,USD
+2026-12-19,Functions,azure-003,East US,53.05,179.22,USD
+2026-12-19,Functions,azure-004,East US,25.61,142.86,USD
+2026-12-19,Functions,azure-005,East US,81.96,117.56,USD
+2026-12-19,Functions,azure-006,East US,43.08,47.36,USD
+2026-12-19,Functions,azure-007,East US,95.03,82.04,USD
+2026-12-19,Functions,azure-008,Central India,11.87,169.41,USD
+2026-12-19,Functions,azure-009,West Europe,68.24,16.09,USD
+2026-12-19,Functions,azure-010,Central India,97.67,123.54,USD
+2026-12-19,CDN,azure-001,West Europe,86.66,47.29,USD
+2026-12-19,CDN,azure-002,West Europe,48.6,20.86,USD
+2026-12-19,CDN,azure-003,Central India,96.22,58.31,USD
+2026-12-19,CDN,azure-004,West Europe,20.56,42.28,USD
+2026-12-19,CDN,azure-005,East US,79.6,139.91,USD
+2026-12-19,CDN,azure-006,West Europe,54.47,177.23,USD
+2026-12-19,CDN,azure-007,Central India,27.15,51.96,USD
+2026-12-19,CDN,azure-008,East US,35.92,165.42,USD
+2026-12-19,CDN,azure-009,Central India,48.82,99.96,USD
+2026-12-19,CDN,azure-010,Central India,99.57,48.78,USD
+2026-12-20,Virtual Machines,azure-001,West Europe,27.04,62.37,USD
+2026-12-20,Virtual Machines,azure-002,Central India,12.59,44.11,USD
+2026-12-20,Virtual Machines,azure-003,Central India,65.59,185.75,USD
+2026-12-20,Virtual Machines,azure-004,East US,62.46,173.5,USD
+2026-12-20,Virtual Machines,azure-005,Central India,10.93,127.21,USD
+2026-12-20,Virtual Machines,azure-006,East US,97.7,35.71,USD
+2026-12-20,Virtual Machines,azure-007,Central India,74.2,82.76,USD
+2026-12-20,Virtual Machines,azure-008,West Europe,63.75,138.1,USD
+2026-12-20,Virtual Machines,azure-009,West Europe,15.29,25.0,USD
+2026-12-20,Virtual Machines,azure-010,Central India,52.38,71.25,USD
+2026-12-20,Storage,azure-001,West Europe,94.54,75.07,USD
+2026-12-20,Storage,azure-002,West Europe,73.86,184.16,USD
+2026-12-20,Storage,azure-003,Central India,32.83,156.15,USD
+2026-12-20,Storage,azure-004,East US,97.98,122.3,USD
+2026-12-20,Storage,azure-005,Central India,97.13,131.48,USD
+2026-12-20,Storage,azure-006,West Europe,26.14,111.6,USD
+2026-12-20,Storage,azure-007,East US,93.73,42.24,USD
+2026-12-20,Storage,azure-008,Central India,18.07,168.27,USD
+2026-12-20,Storage,azure-009,East US,22.76,138.43,USD
+2026-12-20,Storage,azure-010,Central India,98.07,32.8,USD
+2026-12-20,SQL Database,azure-001,East US,77.3,100.86,USD
+2026-12-20,SQL Database,azure-002,East US,91.25,176.87,USD
+2026-12-20,SQL Database,azure-003,East US,56.53,58.85,USD
+2026-12-20,SQL Database,azure-004,Central India,38.4,89.57,USD
+2026-12-20,SQL Database,azure-005,Central India,60.01,189.03,USD
+2026-12-20,SQL Database,azure-006,West Europe,81.84,176.27,USD
+2026-12-20,SQL Database,azure-007,Central India,14.91,21.47,USD
+2026-12-20,SQL Database,azure-008,East US,33.42,44.6,USD
+2026-12-20,SQL Database,azure-009,East US,20.44,137.66,USD
+2026-12-20,SQL Database,azure-010,East US,13.67,171.34,USD
+2026-12-20,Functions,azure-001,West Europe,60.48,75.46,USD
+2026-12-20,Functions,azure-002,Central India,86.13,93.48,USD
+2026-12-20,Functions,azure-003,Central India,41.46,166.3,USD
+2026-12-20,Functions,azure-004,East US,26.26,48.26,USD
+2026-12-20,Functions,azure-005,West Europe,84.03,41.96,USD
+2026-12-20,Functions,azure-006,West Europe,62.71,112.26,USD
+2026-12-20,Functions,azure-007,Central India,57.34,115.87,USD
+2026-12-20,Functions,azure-008,East US,92.84,113.6,USD
+2026-12-20,Functions,azure-009,East US,70.92,55.82,USD
+2026-12-20,Functions,azure-010,Central India,35.59,169.95,USD
+2026-12-20,CDN,azure-001,Central India,45.48,186.68,USD
+2026-12-20,CDN,azure-002,Central India,85.33,117.08,USD
+2026-12-20,CDN,azure-003,Central India,51.42,39.37,USD
+2026-12-20,CDN,azure-004,East US,50.86,137.97,USD
+2026-12-20,CDN,azure-005,West Europe,69.22,182.03,USD
+2026-12-20,CDN,azure-006,Central India,69.06,70.64,USD
+2026-12-20,CDN,azure-007,East US,95.27,181.26,USD
+2026-12-20,CDN,azure-008,West Europe,21.64,189.97,USD
+2026-12-20,CDN,azure-009,West Europe,35.47,165.66,USD
+2026-12-20,CDN,azure-010,West Europe,16.37,154.07,USD
+2026-12-21,Virtual Machines,azure-001,East US,18.33,907.19,USD
+2026-12-21,Virtual Machines,azure-002,Central India,96.85,287.1,USD
+2026-12-21,Virtual Machines,azure-003,Central India,11.85,830.31,USD
+2026-12-21,Virtual Machines,azure-004,East US,80.15,245.32,USD
+2026-12-21,Virtual Machines,azure-005,West Europe,23.87,313.59,USD
+2026-12-21,Virtual Machines,azure-006,East US,76.23,325.71,USD
+2026-12-21,Virtual Machines,azure-007,West Europe,64.32,880.31,USD
+2026-12-21,Virtual Machines,azure-008,Central India,84.88,379.55,USD
+2026-12-21,Virtual Machines,azure-009,East US,50.09,516.26,USD
+2026-12-21,Virtual Machines,azure-010,East US,60.68,405.4,USD
+2026-12-21,Storage,azure-001,East US,82.99,87.31,USD
+2026-12-21,Storage,azure-002,East US,66.76,121.27,USD
+2026-12-21,Storage,azure-003,West Europe,40.76,28.54,USD
+2026-12-21,Storage,azure-004,Central India,68.28,94.51,USD
+2026-12-21,Storage,azure-005,East US,57.46,139.03,USD
+2026-12-21,Storage,azure-006,Central India,36.16,127.21,USD
+2026-12-21,Storage,azure-007,East US,37.04,89.85,USD
+2026-12-21,Storage,azure-008,West Europe,91.26,187.19,USD
+2026-12-21,Storage,azure-009,West Europe,48.5,161.79,USD
+2026-12-21,Storage,azure-010,West Europe,16.89,113.2,USD
+2026-12-21,SQL Database,azure-001,Central India,55.96,20.03,USD
+2026-12-21,SQL Database,azure-002,East US,69.48,85.52,USD
+2026-12-21,SQL Database,azure-003,East US,41.99,113.19,USD
+2026-12-21,SQL Database,azure-004,West Europe,11.46,116.23,USD
+2026-12-21,SQL Database,azure-005,East US,26.16,143.81,USD
+2026-12-21,SQL Database,azure-006,East US,14.07,44.43,USD
+2026-12-21,SQL Database,azure-007,West Europe,36.79,86.09,USD
+2026-12-21,SQL Database,azure-008,East US,78.16,116.52,USD
+2026-12-21,SQL Database,azure-009,East US,40.72,92.09,USD
+2026-12-21,SQL Database,azure-010,Central India,29.0,175.42,USD
+2026-12-21,Functions,azure-001,West Europe,33.34,25.92,USD
+2026-12-21,Functions,azure-002,East US,58.09,131.87,USD
+2026-12-21,Functions,azure-003,Central India,11.2,13.04,USD
+2026-12-21,Functions,azure-004,East US,72.26,128.73,USD
+2026-12-21,Functions,azure-005,West Europe,64.17,166.64,USD
+2026-12-21,Functions,azure-006,West Europe,83.18,98.64,USD
+2026-12-21,Functions,azure-007,West Europe,70.64,121.78,USD
+2026-12-21,Functions,azure-008,East US,82.42,134.87,USD
+2026-12-21,Functions,azure-009,Central India,11.25,27.6,USD
+2026-12-21,Functions,azure-010,Central India,72.64,31.92,USD
+2026-12-21,CDN,azure-001,Central India,28.83,45.5,USD
+2026-12-21,CDN,azure-002,West Europe,31.76,127.45,USD
+2026-12-21,CDN,azure-003,West Europe,27.18,161.89,USD
+2026-12-21,CDN,azure-004,East US,23.33,65.56,USD
+2026-12-21,CDN,azure-005,Central India,24.95,87.09,USD
+2026-12-21,CDN,azure-006,West Europe,50.07,39.13,USD
+2026-12-21,CDN,azure-007,Central India,87.38,98.34,USD
+2026-12-21,CDN,azure-008,Central India,36.53,116.17,USD
+2026-12-21,CDN,azure-009,East US,14.58,159.64,USD
+2026-12-21,CDN,azure-010,West Europe,86.29,13.4,USD
+2026-12-22,Virtual Machines,azure-001,East US,86.38,88.86,USD
+2026-12-22,Virtual Machines,azure-002,West Europe,75.8,143.2,USD
+2026-12-22,Virtual Machines,azure-003,Central India,53.87,189.83,USD
+2026-12-22,Virtual Machines,azure-004,West Europe,75.22,98.53,USD
+2026-12-22,Virtual Machines,azure-005,East US,30.87,178.48,USD
+2026-12-22,Virtual Machines,azure-006,Central India,47.98,22.81,USD
+2026-12-22,Virtual Machines,azure-007,Central India,34.11,68.22,USD
+2026-12-22,Virtual Machines,azure-008,East US,20.52,127.4,USD
+2026-12-22,Virtual Machines,azure-009,West Europe,41.21,122.84,USD
+2026-12-22,Virtual Machines,azure-010,Central India,24.52,136.16,USD
+2026-12-22,Storage,azure-001,East US,40.95,141.27,USD
+2026-12-22,Storage,azure-002,Central India,62.89,53.31,USD
+2026-12-22,Storage,azure-003,West Europe,86.81,133.93,USD
+2026-12-22,Storage,azure-004,East US,21.8,139.31,USD
+2026-12-22,Storage,azure-005,West Europe,45.13,64.22,USD
+2026-12-22,Storage,azure-006,West Europe,68.73,86.2,USD
+2026-12-22,Storage,azure-007,East US,81.98,76.13,USD
+2026-12-22,Storage,azure-008,West Europe,28.65,162.33,USD
+2026-12-22,Storage,azure-009,Central India,70.04,134.94,USD
+2026-12-22,Storage,azure-010,Central India,24.07,34.98,USD
+2026-12-22,SQL Database,azure-001,East US,94.87,99.61,USD
+2026-12-22,SQL Database,azure-002,Central India,28.85,99.88,USD
+2026-12-22,SQL Database,azure-003,Central India,42.29,20.37,USD
+2026-12-22,SQL Database,azure-004,West Europe,24.27,58.42,USD
+2026-12-22,SQL Database,azure-005,West Europe,12.88,159.37,USD
+2026-12-22,SQL Database,azure-006,East US,20.26,23.33,USD
+2026-12-22,SQL Database,azure-007,West Europe,30.17,52.35,USD
+2026-12-22,SQL Database,azure-008,East US,80.64,57.89,USD
+2026-12-22,SQL Database,azure-009,West Europe,34.07,148.95,USD
+2026-12-22,SQL Database,azure-010,West Europe,88.63,38.91,USD
+2026-12-22,Functions,azure-001,Central India,73.58,119.56,USD
+2026-12-22,Functions,azure-002,East US,81.91,176.94,USD
+2026-12-22,Functions,azure-003,Central India,97.72,183.35,USD
+2026-12-22,Functions,azure-004,West Europe,80.39,151.13,USD
+2026-12-22,Functions,azure-005,West Europe,13.78,180.63,USD
+2026-12-22,Functions,azure-006,West Europe,20.63,30.76,USD
+2026-12-22,Functions,azure-007,East US,24.13,48.56,USD
+2026-12-22,Functions,azure-008,East US,78.58,64.0,USD
+2026-12-22,Functions,azure-009,Central India,23.89,100.71,USD
+2026-12-22,Functions,azure-010,Central India,21.07,76.75,USD
+2026-12-22,CDN,azure-001,East US,79.23,47.94,USD
+2026-12-22,CDN,azure-002,East US,40.72,13.17,USD
+2026-12-22,CDN,azure-003,Central India,33.94,101.89,USD
+2026-12-22,CDN,azure-004,East US,42.46,139.31,USD
+2026-12-22,CDN,azure-005,Central India,77.79,130.37,USD
+2026-12-22,CDN,azure-006,Central India,22.42,106.28,USD
+2026-12-22,CDN,azure-007,East US,90.83,88.33,USD
+2026-12-22,CDN,azure-008,West Europe,81.51,181.43,USD
+2026-12-22,CDN,azure-009,Central India,49.83,76.4,USD
+2026-12-22,CDN,azure-010,West Europe,82.56,149.09,USD
+2026-12-23,Virtual Machines,azure-001,Central India,40.45,179.97,USD
+2026-12-23,Virtual Machines,azure-002,Central India,49.07,83.49,USD
+2026-12-23,Virtual Machines,azure-003,Central India,69.42,82.0,USD
+2026-12-23,Virtual Machines,azure-004,West Europe,15.2,126.18,USD
+2026-12-23,Virtual Machines,azure-005,West Europe,81.92,124.43,USD
+2026-12-23,Virtual Machines,azure-006,East US,47.74,167.89,USD
+2026-12-23,Virtual Machines,azure-007,West Europe,59.82,169.67,USD
+2026-12-23,Virtual Machines,azure-008,West Europe,38.23,66.17,USD
+2026-12-23,Virtual Machines,azure-009,East US,91.02,73.26,USD
+2026-12-23,Virtual Machines,azure-010,Central India,73.03,120.65,USD
+2026-12-23,Storage,azure-001,Central India,89.88,91.42,USD
+2026-12-23,Storage,azure-002,West Europe,68.68,123.14,USD
+2026-12-23,Storage,azure-003,West Europe,46.41,136.15,USD
+2026-12-23,Storage,azure-004,East US,17.59,47.12,USD
+2026-12-23,Storage,azure-005,East US,75.26,107.66,USD
+2026-12-23,Storage,azure-006,Central India,56.84,143.73,USD
+2026-12-23,Storage,azure-007,Central India,18.35,108.26,USD
+2026-12-23,Storage,azure-008,West Europe,40.66,110.22,USD
+2026-12-23,Storage,azure-009,Central India,12.51,125.15,USD
+2026-12-23,Storage,azure-010,West Europe,33.28,153.79,USD
+2026-12-23,SQL Database,azure-001,East US,75.39,160.14,USD
+2026-12-23,SQL Database,azure-002,Central India,75.88,187.68,USD
+2026-12-23,SQL Database,azure-003,East US,66.43,161.8,USD
+2026-12-23,SQL Database,azure-004,Central India,78.09,75.1,USD
+2026-12-23,SQL Database,azure-005,East US,36.82,179.56,USD
+2026-12-23,SQL Database,azure-006,East US,40.51,143.16,USD
+2026-12-23,SQL Database,azure-007,West Europe,99.01,54.03,USD
+2026-12-23,SQL Database,azure-008,West Europe,69.9,112.68,USD
+2026-12-23,SQL Database,azure-009,Central India,41.53,162.32,USD
+2026-12-23,SQL Database,azure-010,West Europe,61.55,62.65,USD
+2026-12-23,Functions,azure-001,East US,56.77,36.91,USD
+2026-12-23,Functions,azure-002,East US,56.48,56.08,USD
+2026-12-23,Functions,azure-003,East US,50.89,46.27,USD
+2026-12-23,Functions,azure-004,East US,84.56,38.09,USD
+2026-12-23,Functions,azure-005,Central India,48.24,26.59,USD
+2026-12-23,Functions,azure-006,Central India,50.15,35.15,USD
+2026-12-23,Functions,azure-007,West Europe,46.25,77.73,USD
+2026-12-23,Functions,azure-008,East US,88.48,111.5,USD
+2026-12-23,Functions,azure-009,West Europe,48.11,116.01,USD
+2026-12-23,Functions,azure-010,East US,75.85,90.33,USD
+2026-12-23,CDN,azure-001,Central India,22.99,86.21,USD
+2026-12-23,CDN,azure-002,West Europe,51.19,34.63,USD
+2026-12-23,CDN,azure-003,West Europe,87.69,184.31,USD
+2026-12-23,CDN,azure-004,Central India,50.99,33.01,USD
+2026-12-23,CDN,azure-005,Central India,94.97,17.8,USD
+2026-12-23,CDN,azure-006,Central India,64.14,77.74,USD
+2026-12-23,CDN,azure-007,Central India,43.26,84.73,USD
+2026-12-23,CDN,azure-008,West Europe,23.8,63.55,USD
+2026-12-23,CDN,azure-009,East US,37.29,78.12,USD
+2026-12-23,CDN,azure-010,Central India,22.79,98.49,USD
+2026-12-24,Virtual Machines,azure-001,Central India,94.31,116.95,USD
+2026-12-24,Virtual Machines,azure-002,East US,29.4,66.32,USD
+2026-12-24,Virtual Machines,azure-003,East US,10.19,157.8,USD
+2026-12-24,Virtual Machines,azure-004,Central India,88.34,109.46,USD
+2026-12-24,Virtual Machines,azure-005,West Europe,37.87,86.33,USD
+2026-12-24,Virtual Machines,azure-006,East US,80.32,92.52,USD
+2026-12-24,Virtual Machines,azure-007,West Europe,85.03,96.59,USD
+2026-12-24,Virtual Machines,azure-008,Central India,55.43,35.64,USD
+2026-12-24,Virtual Machines,azure-009,East US,70.05,94.05,USD
+2026-12-24,Virtual Machines,azure-010,West Europe,39.27,38.52,USD
+2026-12-24,Storage,azure-001,West Europe,66.12,154.37,USD
+2026-12-24,Storage,azure-002,East US,40.51,80.93,USD
+2026-12-24,Storage,azure-003,West Europe,90.1,20.16,USD
+2026-12-24,Storage,azure-004,West Europe,17.97,142.99,USD
+2026-12-24,Storage,azure-005,Central India,61.48,41.48,USD
+2026-12-24,Storage,azure-006,West Europe,37.8,153.72,USD
+2026-12-24,Storage,azure-007,West Europe,60.34,126.84,USD
+2026-12-24,Storage,azure-008,West Europe,58.77,46.25,USD
+2026-12-24,Storage,azure-009,West Europe,56.96,146.86,USD
+2026-12-24,Storage,azure-010,West Europe,90.72,145.6,USD
+2026-12-24,SQL Database,azure-001,West Europe,26.18,33.41,USD
+2026-12-24,SQL Database,azure-002,Central India,32.08,15.38,USD
+2026-12-24,SQL Database,azure-003,West Europe,49.98,137.6,USD
+2026-12-24,SQL Database,azure-004,West Europe,38.84,155.63,USD
+2026-12-24,SQL Database,azure-005,East US,87.58,116.82,USD
+2026-12-24,SQL Database,azure-006,East US,26.25,16.14,USD
+2026-12-24,SQL Database,azure-007,West Europe,38.56,16.28,USD
+2026-12-24,SQL Database,azure-008,Central India,98.18,57.78,USD
+2026-12-24,SQL Database,azure-009,East US,22.96,108.44,USD
+2026-12-24,SQL Database,azure-010,Central India,23.88,57.49,USD
+2026-12-24,Functions,azure-001,West Europe,25.23,181.49,USD
+2026-12-24,Functions,azure-002,East US,26.33,121.38,USD
+2026-12-24,Functions,azure-003,East US,45.09,138.97,USD
+2026-12-24,Functions,azure-004,East US,90.37,68.97,USD
+2026-12-24,Functions,azure-005,Central India,14.67,57.91,USD
+2026-12-24,Functions,azure-006,West Europe,62.74,54.65,USD
+2026-12-24,Functions,azure-007,West Europe,44.65,99.75,USD
+2026-12-24,Functions,azure-008,Central India,38.65,32.48,USD
+2026-12-24,Functions,azure-009,Central India,53.58,110.46,USD
+2026-12-24,Functions,azure-010,Central India,92.24,84.53,USD
+2026-12-24,CDN,azure-001,West Europe,96.71,15.31,USD
+2026-12-24,CDN,azure-002,Central India,78.67,132.17,USD
+2026-12-24,CDN,azure-003,Central India,37.42,127.98,USD
+2026-12-24,CDN,azure-004,Central India,86.17,84.4,USD
+2026-12-24,CDN,azure-005,Central India,43.6,101.08,USD
+2026-12-24,CDN,azure-006,Central India,58.38,187.38,USD
+2026-12-24,CDN,azure-007,West Europe,50.66,87.43,USD
+2026-12-24,CDN,azure-008,East US,96.5,12.18,USD
+2026-12-24,CDN,azure-009,West Europe,97.49,122.49,USD
+2026-12-24,CDN,azure-010,East US,34.6,12.1,USD
+2026-12-25,Virtual Machines,azure-001,West Europe,44.21,56.66,USD
+2026-12-25,Virtual Machines,azure-002,West Europe,29.15,74.55,USD
+2026-12-25,Virtual Machines,azure-003,East US,14.09,161.64,USD
+2026-12-25,Virtual Machines,azure-004,West Europe,16.29,143.57,USD
+2026-12-25,Virtual Machines,azure-005,West Europe,21.07,27.97,USD
+2026-12-25,Virtual Machines,azure-006,West Europe,99.89,36.86,USD
+2026-12-25,Virtual Machines,azure-007,Central India,64.94,168.33,USD
+2026-12-25,Virtual Machines,azure-008,East US,89.55,182.42,USD
+2026-12-25,Virtual Machines,azure-009,West Europe,33.52,180.28,USD
+2026-12-25,Virtual Machines,azure-010,East US,34.57,145.98,USD
+2026-12-25,Storage,azure-001,East US,40.75,129.89,USD
+2026-12-25,Storage,azure-002,West Europe,39.56,93.84,USD
+2026-12-25,Storage,azure-003,Central India,68.18,174.7,USD
+2026-12-25,Storage,azure-004,East US,10.39,12.36,USD
+2026-12-25,Storage,azure-005,Central India,47.18,13.7,USD
+2026-12-25,Storage,azure-006,West Europe,54.01,171.36,USD
+2026-12-25,Storage,azure-007,Central India,80.86,81.92,USD
+2026-12-25,Storage,azure-008,Central India,58.48,127.54,USD
+2026-12-25,Storage,azure-009,West Europe,50.07,170.88,USD
+2026-12-25,Storage,azure-010,East US,84.47,33.97,USD
+2026-12-25,SQL Database,azure-001,Central India,85.52,75.72,USD
+2026-12-25,SQL Database,azure-002,Central India,21.23,156.51,USD
+2026-12-25,SQL Database,azure-003,Central India,50.01,77.95,USD
+2026-12-25,SQL Database,azure-004,Central India,78.26,51.43,USD
+2026-12-25,SQL Database,azure-005,West Europe,42.2,133.14,USD
+2026-12-25,SQL Database,azure-006,West Europe,66.27,28.01,USD
+2026-12-25,SQL Database,azure-007,Central India,31.08,155.9,USD
+2026-12-25,SQL Database,azure-008,East US,13.31,99.9,USD
+2026-12-25,SQL Database,azure-009,West Europe,73.63,99.73,USD
+2026-12-25,SQL Database,azure-010,Central India,98.58,49.22,USD
+2026-12-25,Functions,azure-001,Central India,88.29,125.64,USD
+2026-12-25,Functions,azure-002,East US,25.34,113.3,USD
+2026-12-25,Functions,azure-003,West Europe,60.91,46.49,USD
+2026-12-25,Functions,azure-004,West Europe,25.8,133.46,USD
+2026-12-25,Functions,azure-005,West Europe,15.85,116.69,USD
+2026-12-25,Functions,azure-006,West Europe,86.99,58.21,USD
+2026-12-25,Functions,azure-007,West Europe,80.4,168.82,USD
+2026-12-25,Functions,azure-008,West Europe,12.08,46.15,USD
+2026-12-25,Functions,azure-009,West Europe,57.96,184.63,USD
+2026-12-25,Functions,azure-010,West Europe,89.48,57.02,USD
+2026-12-25,CDN,azure-001,East US,67.69,12.35,USD
+2026-12-25,CDN,azure-002,Central India,86.85,179.87,USD
+2026-12-25,CDN,azure-003,East US,34.66,69.49,USD
+2026-12-25,CDN,azure-004,East US,54.6,133.07,USD
+2026-12-25,CDN,azure-005,Central India,89.54,104.07,USD
+2026-12-25,CDN,azure-006,East US,92.66,51.97,USD
+2026-12-25,CDN,azure-007,East US,10.46,106.77,USD
+2026-12-25,CDN,azure-008,Central India,89.21,46.64,USD
+2026-12-25,CDN,azure-009,West Europe,30.31,155.77,USD
+2026-12-25,CDN,azure-010,Central India,92.53,134.74,USD
+2026-12-26,Virtual Machines,azure-001,East US,37.97,47.04,USD
+2026-12-26,Virtual Machines,azure-002,Central India,12.51,123.43,USD
+2026-12-26,Virtual Machines,azure-003,Central India,63.33,88.89,USD
+2026-12-26,Virtual Machines,azure-004,East US,85.65,123.48,USD
+2026-12-26,Virtual Machines,azure-005,East US,31.45,55.99,USD
+2026-12-26,Virtual Machines,azure-006,Central India,83.95,72.66,USD
+2026-12-26,Virtual Machines,azure-007,Central India,94.92,104.5,USD
+2026-12-26,Virtual Machines,azure-008,West Europe,49.47,150.08,USD
+2026-12-26,Virtual Machines,azure-009,East US,62.1,29.03,USD
+2026-12-26,Virtual Machines,azure-010,Central India,92.5,27.23,USD
+2026-12-26,Storage,azure-001,West Europe,15.85,79.18,USD
+2026-12-26,Storage,azure-002,East US,14.93,34.7,USD
+2026-12-26,Storage,azure-003,East US,15.92,120.71,USD
+2026-12-26,Storage,azure-004,West Europe,14.7,132.61,USD
+2026-12-26,Storage,azure-005,East US,18.62,163.29,USD
+2026-12-26,Storage,azure-006,Central India,87.81,145.85,USD
+2026-12-26,Storage,azure-007,West Europe,10.95,152.17,USD
+2026-12-26,Storage,azure-008,East US,89.19,80.34,USD
+2026-12-26,Storage,azure-009,East US,68.58,122.22,USD
+2026-12-26,Storage,azure-010,Central India,50.87,132.29,USD
+2026-12-26,SQL Database,azure-001,Central India,19.72,70.42,USD
+2026-12-26,SQL Database,azure-002,West Europe,16.08,14.19,USD
+2026-12-26,SQL Database,azure-003,Central India,91.39,152.52,USD
+2026-12-26,SQL Database,azure-004,West Europe,33.07,34.42,USD
+2026-12-26,SQL Database,azure-005,West Europe,65.88,86.94,USD
+2026-12-26,SQL Database,azure-006,Central India,81.73,45.09,USD
+2026-12-26,SQL Database,azure-007,East US,62.61,22.77,USD
+2026-12-26,SQL Database,azure-008,West Europe,77.89,103.34,USD
+2026-12-26,SQL Database,azure-009,West Europe,79.79,67.39,USD
+2026-12-26,SQL Database,azure-010,East US,64.3,38.24,USD
+2026-12-26,Functions,azure-001,Central India,56.59,63.81,USD
+2026-12-26,Functions,azure-002,Central India,15.16,129.07,USD
+2026-12-26,Functions,azure-003,West Europe,87.28,102.27,USD
+2026-12-26,Functions,azure-004,Central India,97.89,87.13,USD
+2026-12-26,Functions,azure-005,Central India,80.67,126.02,USD
+2026-12-26,Functions,azure-006,West Europe,52.82,72.8,USD
+2026-12-26,Functions,azure-007,East US,63.98,135.15,USD
+2026-12-26,Functions,azure-008,West Europe,60.95,70.94,USD
+2026-12-26,Functions,azure-009,East US,47.68,71.75,USD
+2026-12-26,Functions,azure-010,East US,88.85,40.89,USD
+2026-12-26,CDN,azure-001,East US,29.75,174.08,USD
+2026-12-26,CDN,azure-002,Central India,72.39,12.66,USD
+2026-12-26,CDN,azure-003,Central India,31.51,95.04,USD
+2026-12-26,CDN,azure-004,East US,82.65,142.76,USD
+2026-12-26,CDN,azure-005,East US,26.58,78.91,USD
+2026-12-26,CDN,azure-006,East US,10.89,188.2,USD
+2026-12-26,CDN,azure-007,West Europe,20.37,75.7,USD
+2026-12-26,CDN,azure-008,Central India,66.82,63.72,USD
+2026-12-26,CDN,azure-009,East US,13.95,174.46,USD
+2026-12-26,CDN,azure-010,Central India,35.57,17.28,USD
+2026-12-27,Virtual Machines,azure-001,East US,74.7,50.97,USD
+2026-12-27,Virtual Machines,azure-002,West Europe,32.14,72.49,USD
+2026-12-27,Virtual Machines,azure-003,Central India,85.86,46.89,USD
+2026-12-27,Virtual Machines,azure-004,Central India,84.83,174.1,USD
+2026-12-27,Virtual Machines,azure-005,West Europe,80.87,36.43,USD
+2026-12-27,Virtual Machines,azure-006,Central India,37.46,31.75,USD
+2026-12-27,Virtual Machines,azure-007,East US,69.48,54.75,USD
+2026-12-27,Virtual Machines,azure-008,West Europe,89.35,179.53,USD
+2026-12-27,Virtual Machines,azure-009,Central India,20.66,168.35,USD
+2026-12-27,Virtual Machines,azure-010,Central India,81.54,169.12,USD
+2026-12-27,Storage,azure-001,East US,72.49,46.12,USD
+2026-12-27,Storage,azure-002,East US,97.93,68.6,USD
+2026-12-27,Storage,azure-003,Central India,78.68,55.53,USD
+2026-12-27,Storage,azure-004,West Europe,36.48,116.54,USD
+2026-12-27,Storage,azure-005,Central India,14.79,38.44,USD
+2026-12-27,Storage,azure-006,Central India,86.64,153.62,USD
+2026-12-27,Storage,azure-007,East US,28.83,184.37,USD
+2026-12-27,Storage,azure-008,East US,81.19,26.49,USD
+2026-12-27,Storage,azure-009,Central India,55.78,121.45,USD
+2026-12-27,Storage,azure-010,West Europe,77.6,145.73,USD
+2026-12-27,SQL Database,azure-001,West Europe,51.78,78.62,USD
+2026-12-27,SQL Database,azure-002,East US,57.29,69.28,USD
+2026-12-27,SQL Database,azure-003,East US,52.64,98.03,USD
+2026-12-27,SQL Database,azure-004,West Europe,92.91,115.45,USD
+2026-12-27,SQL Database,azure-005,Central India,28.65,115.95,USD
+2026-12-27,SQL Database,azure-006,East US,87.69,171.29,USD
+2026-12-27,SQL Database,azure-007,East US,48.25,82.47,USD
+2026-12-27,SQL Database,azure-008,Central India,94.19,79.12,USD
+2026-12-27,SQL Database,azure-009,West Europe,17.63,78.59,USD
+2026-12-27,SQL Database,azure-010,East US,50.01,145.79,USD
+2026-12-27,Functions,azure-001,West Europe,13.7,74.58,USD
+2026-12-27,Functions,azure-002,East US,48.35,103.18,USD
+2026-12-27,Functions,azure-003,East US,43.08,95.22,USD
+2026-12-27,Functions,azure-004,East US,44.41,100.56,USD
+2026-12-27,Functions,azure-005,Central India,33.91,43.96,USD
+2026-12-27,Functions,azure-006,Central India,36.51,25.51,USD
+2026-12-27,Functions,azure-007,West Europe,67.93,101.31,USD
+2026-12-27,Functions,azure-008,Central India,18.86,151.89,USD
+2026-12-27,Functions,azure-009,Central India,59.14,24.7,USD
+2026-12-27,Functions,azure-010,West Europe,39.63,71.41,USD
+2026-12-27,CDN,azure-001,West Europe,86.09,65.88,USD
+2026-12-27,CDN,azure-002,West Europe,99.82,45.93,USD
+2026-12-27,CDN,azure-003,West Europe,76.58,189.72,USD
+2026-12-27,CDN,azure-004,Central India,79.31,174.4,USD
+2026-12-27,CDN,azure-005,East US,80.48,62.17,USD
+2026-12-27,CDN,azure-006,East US,83.97,83.88,USD
+2026-12-27,CDN,azure-007,Central India,52.48,146.89,USD
+2026-12-27,CDN,azure-008,Central India,87.89,103.25,USD
+2026-12-27,CDN,azure-009,West Europe,77.42,52.51,USD
+2026-12-27,CDN,azure-010,West Europe,62.83,96.45,USD
+2026-12-28,Virtual Machines,azure-001,East US,75.03,110.37,USD
+2026-12-28,Virtual Machines,azure-002,Central India,38.18,94.13,USD
+2026-12-28,Virtual Machines,azure-003,West Europe,47.59,45.44,USD
+2026-12-28,Virtual Machines,azure-004,West Europe,12.71,90.09,USD
+2026-12-28,Virtual Machines,azure-005,Central India,37.5,36.73,USD
+2026-12-28,Virtual Machines,azure-006,East US,82.94,143.33,USD
+2026-12-28,Virtual Machines,azure-007,East US,30.29,160.51,USD
+2026-12-28,Virtual Machines,azure-008,East US,78.66,87.78,USD
+2026-12-28,Virtual Machines,azure-009,East US,39.35,134.91,USD
+2026-12-28,Virtual Machines,azure-010,Central India,92.99,16.14,USD
+2026-12-28,Storage,azure-001,East US,61.14,39.36,USD
+2026-12-28,Storage,azure-002,West Europe,61.65,154.25,USD
+2026-12-28,Storage,azure-003,East US,28.38,81.58,USD
+2026-12-28,Storage,azure-004,West Europe,44.78,81.53,USD
+2026-12-28,Storage,azure-005,East US,61.26,96.51,USD
+2026-12-28,Storage,azure-006,East US,18.39,92.37,USD
+2026-12-28,Storage,azure-007,West Europe,25.99,30.57,USD
+2026-12-28,Storage,azure-008,West Europe,53.98,159.11,USD
+2026-12-28,Storage,azure-009,Central India,92.02,45.23,USD
+2026-12-28,Storage,azure-010,Central India,30.97,80.69,USD
+2026-12-28,SQL Database,azure-001,Central India,50.92,129.4,USD
+2026-12-28,SQL Database,azure-002,Central India,25.46,77.62,USD
+2026-12-28,SQL Database,azure-003,East US,45.2,165.03,USD
+2026-12-28,SQL Database,azure-004,Central India,58.28,188.15,USD
+2026-12-28,SQL Database,azure-005,Central India,45.01,97.13,USD
+2026-12-28,SQL Database,azure-006,Central India,21.69,172.84,USD
+2026-12-28,SQL Database,azure-007,East US,83.61,48.61,USD
+2026-12-28,SQL Database,azure-008,Central India,64.33,130.33,USD
+2026-12-28,SQL Database,azure-009,West Europe,28.27,179.17,USD
+2026-12-28,SQL Database,azure-010,East US,34.79,139.59,USD
+2026-12-28,Functions,azure-001,Central India,50.12,13.32,USD
+2026-12-28,Functions,azure-002,West Europe,82.68,158.78,USD
+2026-12-28,Functions,azure-003,West Europe,89.13,105.6,USD
+2026-12-28,Functions,azure-004,West Europe,13.52,93.92,USD
+2026-12-28,Functions,azure-005,West Europe,89.29,28.22,USD
+2026-12-28,Functions,azure-006,West Europe,85.84,93.22,USD
+2026-12-28,Functions,azure-007,East US,65.17,153.04,USD
+2026-12-28,Functions,azure-008,Central India,47.35,156.18,USD
+2026-12-28,Functions,azure-009,West Europe,75.99,43.96,USD
+2026-12-28,Functions,azure-010,West Europe,26.51,93.49,USD
+2026-12-28,CDN,azure-001,East US,72.88,113.21,USD
+2026-12-28,CDN,azure-002,Central India,34.64,19.77,USD
+2026-12-28,CDN,azure-003,East US,70.0,123.8,USD
+2026-12-28,CDN,azure-004,West Europe,75.02,23.88,USD
+2026-12-28,CDN,azure-005,East US,47.02,50.67,USD
+2026-12-28,CDN,azure-006,Central India,99.58,147.61,USD
+2026-12-28,CDN,azure-007,Central India,55.4,25.62,USD
+2026-12-28,CDN,azure-008,East US,50.58,150.75,USD
+2026-12-28,CDN,azure-009,West Europe,14.02,56.99,USD
+2026-12-28,CDN,azure-010,West Europe,72.5,16.76,USD
+2026-12-29,Virtual Machines,azure-001,East US,40.93,145.45,USD
+2026-12-29,Virtual Machines,azure-002,Central India,45.7,83.08,USD
+2026-12-29,Virtual Machines,azure-003,Central India,73.82,13.91,USD
+2026-12-29,Virtual Machines,azure-004,West Europe,77.38,36.29,USD
+2026-12-29,Virtual Machines,azure-005,Central India,17.43,98.29,USD
+2026-12-29,Virtual Machines,azure-006,West Europe,95.5,128.95,USD
+2026-12-29,Virtual Machines,azure-007,East US,85.74,36.97,USD
+2026-12-29,Virtual Machines,azure-008,Central India,64.63,42.36,USD
+2026-12-29,Virtual Machines,azure-009,Central India,58.12,43.55,USD
+2026-12-29,Virtual Machines,azure-010,Central India,70.43,81.57,USD
+2026-12-29,Storage,azure-001,East US,23.81,14.0,USD
+2026-12-29,Storage,azure-002,Central India,74.3,75.74,USD
+2026-12-29,Storage,azure-003,West Europe,29.45,170.9,USD
+2026-12-29,Storage,azure-004,West Europe,83.04,136.02,USD
+2026-12-29,Storage,azure-005,West Europe,69.4,126.1,USD
+2026-12-29,Storage,azure-006,West Europe,37.75,30.3,USD
+2026-12-29,Storage,azure-007,Central India,14.38,21.33,USD
+2026-12-29,Storage,azure-008,Central India,93.59,79.18,USD
+2026-12-29,Storage,azure-009,Central India,28.0,78.69,USD
+2026-12-29,Storage,azure-010,Central India,99.04,14.85,USD
+2026-12-29,SQL Database,azure-001,Central India,71.2,72.01,USD
+2026-12-29,SQL Database,azure-002,Central India,81.72,23.24,USD
+2026-12-29,SQL Database,azure-003,Central India,75.16,159.82,USD
+2026-12-29,SQL Database,azure-004,West Europe,19.69,19.83,USD
+2026-12-29,SQL Database,azure-005,West Europe,66.41,70.23,USD
+2026-12-29,SQL Database,azure-006,West Europe,45.56,123.19,USD
+2026-12-29,SQL Database,azure-007,Central India,29.24,88.16,USD
+2026-12-29,SQL Database,azure-008,Central India,11.35,75.47,USD
+2026-12-29,SQL Database,azure-009,Central India,45.03,128.41,USD
+2026-12-29,SQL Database,azure-010,Central India,69.22,93.66,USD
+2026-12-29,Functions,azure-001,West Europe,43.21,61.57,USD
+2026-12-29,Functions,azure-002,Central India,47.0,23.98,USD
+2026-12-29,Functions,azure-003,East US,98.48,148.62,USD
+2026-12-29,Functions,azure-004,West Europe,81.21,30.12,USD
+2026-12-29,Functions,azure-005,West Europe,25.43,176.16,USD
+2026-12-29,Functions,azure-006,West Europe,39.19,182.71,USD
+2026-12-29,Functions,azure-007,East US,71.01,124.3,USD
+2026-12-29,Functions,azure-008,West Europe,21.96,185.08,USD
+2026-12-29,Functions,azure-009,West Europe,38.62,43.21,USD
+2026-12-29,Functions,azure-010,East US,16.08,163.58,USD
+2026-12-29,CDN,azure-001,West Europe,50.4,15.14,USD
+2026-12-29,CDN,azure-002,West Europe,30.92,102.96,USD
+2026-12-29,CDN,azure-003,Central India,30.93,116.57,USD
+2026-12-29,CDN,azure-004,Central India,37.8,121.71,USD
+2026-12-29,CDN,azure-005,Central India,65.78,143.35,USD
+2026-12-29,CDN,azure-006,East US,54.89,22.67,USD
+2026-12-29,CDN,azure-007,East US,28.39,47.96,USD
+2026-12-29,CDN,azure-008,West Europe,63.83,18.75,USD
+2026-12-29,CDN,azure-009,West Europe,88.96,180.37,USD
+2026-12-29,CDN,azure-010,East US,67.92,35.9,USD
+2026-12-30,Virtual Machines,azure-001,West Europe,81.26,147.37,USD
+2026-12-30,Virtual Machines,azure-002,East US,77.55,85.85,USD
+2026-12-30,Virtual Machines,azure-003,West Europe,39.81,52.76,USD
+2026-12-30,Virtual Machines,azure-004,West Europe,14.87,55.12,USD
+2026-12-30,Virtual Machines,azure-005,Central India,82.13,175.35,USD
+2026-12-30,Virtual Machines,azure-006,Central India,64.73,135.94,USD
+2026-12-30,Virtual Machines,azure-007,East US,26.52,79.9,USD
+2026-12-30,Virtual Machines,azure-008,Central India,88.29,124.1,USD
+2026-12-30,Virtual Machines,azure-009,Central India,14.69,24.46,USD
+2026-12-30,Virtual Machines,azure-010,Central India,21.3,188.58,USD
+2026-12-30,Storage,azure-001,West Europe,84.81,42.91,USD
+2026-12-30,Storage,azure-002,Central India,55.67,177.86,USD
+2026-12-30,Storage,azure-003,East US,38.03,87.87,USD
+2026-12-30,Storage,azure-004,Central India,48.16,140.46,USD
+2026-12-30,Storage,azure-005,East US,35.68,119.84,USD
+2026-12-30,Storage,azure-006,West Europe,28.13,91.79,USD
+2026-12-30,Storage,azure-007,East US,17.2,165.51,USD
+2026-12-30,Storage,azure-008,East US,43.99,185.11,USD
+2026-12-30,Storage,azure-009,East US,55.48,95.79,USD
+2026-12-30,Storage,azure-010,Central India,83.76,142.82,USD
+2026-12-30,SQL Database,azure-001,Central India,78.57,153.25,USD
+2026-12-30,SQL Database,azure-002,Central India,78.3,88.08,USD
+2026-12-30,SQL Database,azure-003,West Europe,58.35,176.03,USD
+2026-12-30,SQL Database,azure-004,Central India,33.16,110.41,USD
+2026-12-30,SQL Database,azure-005,East US,35.49,94.53,USD
+2026-12-30,SQL Database,azure-006,East US,16.47,112.06,USD
+2026-12-30,SQL Database,azure-007,East US,27.61,36.32,USD
+2026-12-30,SQL Database,azure-008,Central India,11.16,175.07,USD
+2026-12-30,SQL Database,azure-009,West Europe,43.68,101.12,USD
+2026-12-30,SQL Database,azure-010,East US,94.63,84.01,USD
+2026-12-30,Functions,azure-001,East US,44.56,184.75,USD
+2026-12-30,Functions,azure-002,West Europe,16.41,66.79,USD
+2026-12-30,Functions,azure-003,Central India,44.63,169.53,USD
+2026-12-30,Functions,azure-004,Central India,78.67,112.68,USD
+2026-12-30,Functions,azure-005,West Europe,41.37,182.36,USD
+2026-12-30,Functions,azure-006,West Europe,71.96,138.22,USD
+2026-12-30,Functions,azure-007,West Europe,44.68,135.97,USD
+2026-12-30,Functions,azure-008,Central India,31.81,87.48,USD
+2026-12-30,Functions,azure-009,East US,66.79,18.14,USD
+2026-12-30,Functions,azure-010,West Europe,69.91,132.4,USD
+2026-12-30,CDN,azure-001,West Europe,50.99,38.32,USD
+2026-12-30,CDN,azure-002,East US,32.27,133.23,USD
+2026-12-30,CDN,azure-003,West Europe,85.74,114.94,USD
+2026-12-30,CDN,azure-004,Central India,68.0,14.2,USD
+2026-12-30,CDN,azure-005,East US,73.55,175.21,USD
+2026-12-30,CDN,azure-006,Central India,56.67,185.4,USD
+2026-12-30,CDN,azure-007,East US,24.92,45.61,USD
+2026-12-30,CDN,azure-008,West Europe,37.2,87.98,USD
+2026-12-30,CDN,azure-009,West Europe,89.8,184.25,USD
+2026-12-30,CDN,azure-010,West Europe,47.04,116.32,USD
