@@ -9,7 +9,7 @@ aws_data = pd.read_csv(aws_file)
 print(aws_data.shape) # print shape of aws file
 print(list(aws_data.columns)) # print list of columns of aws file
 print(aws_data.dtypes) # print data types of columns in aws file
-print(aws_data) # print data of aws file
+print(aws_data.head()) # print data of aws file
 print(aws_data.isnull().sum()) # print missing values in aws file
 
 # Read and inspect the azure data
