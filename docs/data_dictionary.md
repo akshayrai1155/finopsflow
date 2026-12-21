@@ -1,7 +1,7 @@
 # FinOpsFlow Data Dictionary
 
 ## AWS Billing Data
-2026-12-01,100000000003,EC2,aws-ec2-001,ap-south-1,12.25,Hours,56.75,USD
+
 | Column | Meaning | Example |
 |---|---|---|
 | `lineItem/UsageStartDate` | Date when usage started | `2026-12-01` |
@@ -11,7 +11,7 @@
 | `product/region` | AWS region | `ap-south-1` |
 | `lineItem/UsageAmount` | Amount of resource usage | `12.25` |
 | `lineItem/UsageUnit` | Usage measurement unit | `Hours` |
-| `lineItem/UnblendedCost` | AWS cost in billing currency | `56.75` |
+| `lineItem/UnblendedCost` | AWS cost in billing currency | `56` |
 | `lineItem/CurrencyCode` | Billing currency | `USD` |
 
 ## Azure Billing Data
