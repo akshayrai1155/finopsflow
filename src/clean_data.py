@@ -41,5 +41,44 @@ def clean_billing_data(input_data, output_data, date_column, cost_column,account
     print(f"cleaned rows {len(data)}")
     print(f"saved to {output_path}")
 
-# clean_billing_data("aws_billing.csv", "aws_billing_clean.csv", "lineItem/UsageStartDate", "lineItem/UnblendedCost", "lineItem/UsageAccountId")
-# clean_billing_data("azure_billing.csv", "azure_billing_clean.csv", "Date", "CostInBillingCurrency", "SubscriptionId")
+
+def user_data_clean():
+    input_path= raw_folder / "daily_users.csv"
+    output_path= processed_folder / "daily_users_clean.csv"
+
+    data = pd.read_csv(input_path)
+    original_rows = len(data)
+    dates_column= data["date"]
+
+    # convert date into date format
+    data["date"]= pd.to_datetime(dates_column,format="%Y-%m-%d", errors= "coerce")
+
+    numeric_columns=["active_users","premium_users","api_calls"]
+
+    # convert numerical values into numeric format 
+    for column in numeric_columns:
+        data[column]= pd.to_numeric(data[column], errors="coerce")
+
+    # drop invalid rows
+    data = data.dropna(subset=["date"]+numeric_columns)
+
+    # check and remove values < 0 
+    data=data[(data["active_users"]>=0) & (data["premium_users"]>=0) & (data["api_calls"]>=0)]
+
+    # drop duplicates
+    data= data.drop_duplicates()
+    
+    removed_rows=original_rows-(len(data))
+    data.to_csv(output_path)
+
+    print(input_path)
+    print(f"original rows {original_rows}")
+    print(f"removed rows {removed_rows}")
+    print(f"Cleaned rows {len(data)}")
+    print(f"Saved to {output_path}")
+
+
+
+clean_billing_data("aws_billing.csv", "aws_billing_clean.csv", "lineItem/UsageStartDate", "lineItem/UnblendedCost", "lineItem/UsageAccountId")
+clean_billing_data("azure_billing.csv", "azure_billing_clean.csv", "Date", "CostInBillingCurrency", "SubscriptionId")
+user_data_clean()
