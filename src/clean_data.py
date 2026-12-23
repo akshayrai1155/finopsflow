@@ -69,7 +69,7 @@ def user_data_clean():
     data= data.drop_duplicates()
     
     removed_rows=original_rows-(len(data))
-    data.to_csv(output_path)
+    data.to_csv(output_path, index= False)
 
     print(input_path)
     print(f"original rows {original_rows}")
