@@ -45,11 +45,11 @@ def load_to_duckdb():
 
     #check count of rows in tables to verify all data is loaded
     for table_d in ["aws_dt","azure_dt","daily_user_dt"]:
-        b=con.execute(f"""
+        count=con.execute(f"""
                     SELECT COUNT(*) FROM {table_d}
                     """).fetchone()[0]
-        print(f"count of rows in {table_d} is {b}")
+        print(f"count of rows in {table_d} is {count}")
 
     con.close()
-    database_folder.mkdir(parents=True,exist_ok=True)
+
 load_to_duckdb()
