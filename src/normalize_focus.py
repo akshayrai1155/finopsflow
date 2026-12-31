@@ -37,21 +37,14 @@ def normalize():
         f"""ALTER TABLE aws_dt RENAME COLUMN "{old_name}" TO "{new_name}" """
         ).fetch_df()
 
-    # check column names
-    aws = con.execute(
-        """SELECT * FROM aws_dt LIMIT 5 """
-    ).fetch_df()
 
     # change azure columns names
     for old_name , new_name in azure_columns.items():
         con.execute(
         f"""ALTER TABLE azure_dt RENAME COLUMN "{old_name}" TO "{new_name}" """
         ).fetch_df()
-    # check azure columns names
-    azure = con.execute(
-            """select * from azure_dt limit 5 """
-        ).fetch_df()
 
+    # check aws and azure columns names
     print(aws.columns)
     print(azure.columns)
     
@@ -65,6 +58,45 @@ def normalize():
     print("Azure Schema ")
     print(azure)
 
+    services={
+
+        "ec2": "Compute",
+        "lambda": "Serverless",
+        "rds": "Database",
+        "s3": "Storage",
+        "cloudfront": "CDN",
+        "virtual machines": "Compute",
+        "storage": "Storage",
+        "sql database": "Database",
+        "functions": "Serverless",
+        "cdn": "CDN"
+    }
+
+    regions={
+        "eastus": "us east",
+        "us-east-1":"us east",
+        "centralindia":"india",
+        "westeurope":"europe west",
+        "ap-south-1":"india",
+        "eu-west-1":"europe west"
+    }
+    # change region name of aws region column to common region name
+    aws=con.execute("""
+        SELECT * FROM aws_dt
+        """).fetch_df()
+    aws["RegionName"]=aws["RegionName"] .str.strip() .str.lower().map(regions)
+
+    # change region name of azure region column to common region name
+    azure=con.execute("""
+            SELECT * FROM azure_dt
+            """).fetch_df()
+    azure["RegionName"]=azure["RegionName"] .str.strip() .str.lower().map(regions)
+
+    # change aws service name to common service name
+    aws["ServiceName"]= aws["ServiceName"].str.strip().str.lower().map(services)
+    
+    # change azure service name to common service name
+    azure["ServiceName"]= azure["ServiceName"].str.strip().str.lower().map(services)
     # combine both tables into one parquet file
     con.execute(f"""
         COPY ( SELECT
@@ -78,7 +110,7 @@ def normalize():
                 BilledCost,
                 BillingCurrency,
                 'AWS' AS ProviderName
-            FROM aws_dt
+            FROM aws
 
             UNION ALL
 
@@ -93,21 +125,11 @@ def normalize():
                 BilledCost,
                 BillingCurrency,
                 'Azure' AS ProviderName
-            FROM azure_dt
+            FROM azure
 
         )
         TO '{output_file}'
         (FORMAT PARQUET)
     """)
 
-    a= con.execute(
-        """
-            SELECT
-                ProviderName,
-                COUNT(*) AS total_records
-                FROM read_parquet("data/processed/normalized_billing.parquet")
-                GROUP BY ProviderName;
-            """
-    ).fetch_df()
-    print(a)
 normalize()
