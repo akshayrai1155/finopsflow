@@ -43,15 +43,16 @@ def normalize():
         con.execute(
         f"""ALTER TABLE azure_dt RENAME COLUMN "{old_name}" TO "{new_name}" """
         ).fetch_df()
-
-    # check aws and azure columns names
-    print(aws.columns)
-    print(azure.columns)
     
     # describe schema of tables to compare
     aws = con.execute("DESCRIBE aws_dt").fetchdf()
     azure = con.execute("DESCRIBE azure_dt").fetchdf()
 
+    # check aws and azure columns names
+    print(aws.columns)
+    print(azure.columns)
+
+    # aws and azure schema
     print("AWS Schema ")
     print(aws)
 

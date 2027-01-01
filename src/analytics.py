@@ -58,8 +58,8 @@ def providercost():
     print("provider cost\n",provider_cost_data)
 
 
-# dailycost()
+dailycost()
 highestspendingservice()
-# servicecost()
-# monthlycost()
-# providercost()
+servicecost()
+monthlycost()
+providercost()
