@@ -4,7 +4,7 @@ con= duckdb.connect("database/database.duckdb")
 parquet_file= "data/processed/normalized_billing.parquet"
 
 def dailycost():
-    dailycost=con.execute(
+    dailycostdata=con.execute(
         f"""
             SELECT ChargePeriodStart, ProviderName, SUM(BilledCost) AS Cost FROM read_parquet('{parquet_file}')
             GROUP BY ChargePeriodStart,ProviderName
@@ -12,10 +12,10 @@ def dailycost():
         """
     ).fetch_df()
     # print daily cost
-    print("daily cost\n",dailycost)
+    print("daily cost\n",dailycostdata)
 
 def monthlycost():
-    monthlycost=con.execute(
+    monthlycostdata=con.execute(
             f"""
                 SELECT DATE_TRUNC('month',ChargePeriodStart) AS BillingMonth, ProviderName, SUM(BilledCost) AS Cost FROM read_parquet('{parquet_file}')
                 GROUP BY BillingMonth,ProviderName
@@ -23,10 +23,10 @@ def monthlycost():
             """
         ).fetch_df()
     # print monthly cost
-    print("monthly cost\n",monthlycost)
+    print("monthly cost\n",monthlycostdata)
 
 def servicecost():
-    servicecost=con.execute(
+    servicecostdata=con.execute(
                 f"""
                     SELECT ProviderName, ServiceName, SUM(BilledCost) AS TotalCost FROM read_parquet('{parquet_file}')
                     GROUP BY ServiceName,ProviderName
@@ -34,20 +34,20 @@ def servicecost():
                 """
             ).fetch_df()
     # print monthly cost
-    print("service cost\n",servicecost)
+    print("service cost\n",servicecostdata)
 
 def highestspendingservice():
-    highestspendingservice=con.execute(
+    highestspendingservicedata=con.execute(
                     f"""
                         SELECT ProviderName, ServiceName, SUM(BilledCost) AS TotalCost FROM read_parquet('{parquet_file}')
                         GROUP BY ServiceName,ProviderName
                         ORDER BY TotalCost desc limit 1;
                     """
                 ).fetch_df()
-    print("highest spending service\n",highestspendingservice)
+    print("highest spending service\n",highestspendingservicedata)
 
 def providercost():
-    provider_cost_data = con.execute(
+    providercostdata = con.execute(
         f"""
             SELECT ProviderName,ROUND(SUM(BilledCost), 2) AS TotalCost FROM read_parquet('{parquet_file}')
             GROUP BY ProviderName
@@ -55,11 +55,21 @@ def providercost():
         """
     ).fetch_df()
 
-    print("provider cost\n",provider_cost_data)
+    print("provider cost\n",providercostdata)
 
+def totalcost():
+    totalcostdata = con.execute(
+        f"""
+            SELECT ROUND(SUM(BilledCost), 2) AS TotalCost FROM read_parquet('{parquet_file}')
+        
+        """
+    ).fetch_df()
+
+    print("total cost\n",totalcostdata)
 
 dailycost()
 highestspendingservice()
 servicecost()
 monthlycost()
 providercost()
+totalcost()
